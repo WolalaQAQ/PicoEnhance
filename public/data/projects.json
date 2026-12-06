@@ -1,0 +1,439 @@
+{
+  "owner": "WolalaQAQ",
+  "suiteName": "PicoEnhance",
+  "repo": "PicoEnhance",
+  "homepage": "https://wolalaqaq.github.io/PicoEnhance/",
+  "community": {
+    "discord": "https://discord.gg/ueSEydeVD8",
+    "qqGroup": "1129699813",
+    "qqQrPath": "./assets/community/qq-group-qr.png",
+    "githubProfile": "https://github.com/WolalaQAQ"
+  },
+  "devices": [
+    { "id": "4pro", "label": { "zh": "PICO 4 Pro", "en": "PICO 4 Pro" } },
+    { "id": "4", "label": { "zh": "PICO 4", "en": "PICO 4" } },
+    { "id": "neo3", "label": { "zh": "PICO Neo 3", "en": "PICO Neo 3" } }
+  ],
+  "rootModes": [
+    { "id": "none", "label": { "zh": "免 Root", "en": "No Root" } },
+    { "id": "magisk", "label": { "zh": "Magisk", "en": "Magisk" } },
+    { "id": "zygisk", "label": { "zh": "Magisk + Zygisk", "en": "Magisk + Zygisk" } }
+  ],
+  "goals": [
+    {
+      "id": "et",
+      "label": { "zh": "眼动与面部追踪 (VRChat)", "en": "Eye & Face Tracking (VRChat)" },
+      "short": { "zh": "眼动面捕", "en": "Eye & Face" }
+    },
+    {
+      "id": "hand",
+      "label": { "zh": "Quest 2 HTA 光学手追", "en": "Quest 2 HTA Hand Tracking" },
+      "short": { "zh": "HTA 手追", "en": "HTA Hands" }
+    },
+    {
+      "id": "vd",
+      "label": { "zh": "Virtual Desktop 串流增强", "en": "Virtual Desktop Enhancements" },
+      "short": { "zh": "VD 增强", "en": "VD Enhance" }
+    },
+    {
+      "id": "index",
+      "label": { "zh": "Valve Index 指虎 MixedVR", "en": "Valve Index Knuckles MixedVR" },
+      "short": { "zh": "Index 指虎", "en": "Index Bridge" }
+    },
+    {
+      "id": "region",
+      "label": { "zh": "国区 / 全球区离线切换", "en": "CN / Global Region Switch" },
+      "short": { "zh": "双区切换", "en": "Region Switch" }
+    },
+    {
+      "id": "usb",
+      "label": { "zh": "消除 USB 重连弹窗", "en": "Silence USB Replug Popups" },
+      "short": { "zh": "USB 静音", "en": "USB Quiet" }
+    }
+  ],
+  "projects": [
+    {
+      "id": "picoet-enhance",
+      "channel": "CH01",
+      "name": "PicoET-Enhance",
+      "repo": "PicoET-Enhance",
+      "category": "tracking",
+      "side": "both",
+      "rootLevel": "magisk",
+      "devices": ["4pro"],
+      "firmware": "PICO OS 5.13.7",
+      "goals": ["et"],
+      "installOrder": 10,
+      "license": "MIT",
+      "tagline": {
+        "zh": "为 PICO 4 Pro 解锁真实瞳孔直径、左右眼独立表情、90/90 Hz 高频眼嘴追踪、头显端后处理调节与局域网相机广播。",
+        "en": "Unlock true pupil diameter, independent per-eye expressions, 90/90 Hz eye & mouth tracking, on-headset post-processing controls, and LAN camera streaming on PICO 4 Pro."
+      },
+      "highlights": {
+        "zh": [
+          "运行期内存 Hook pxreyetrackingservice，不改系统文件，SELinux Enforcing 兼容",
+          "90/90 Hz 眼嘴并行追踪、真实逐眼瞳孔与 EPI1 v2 独立眉眼通道",
+          "附带免 Root 配套应用调节 44 项原厂后处理，并支持 PC Studio 与局域网 MJPEG 相机广播"
+        ],
+        "en": [
+          "In-memory runtime hook on pxreyetrackingservice — zero system file edits, SELinux Enforcing",
+          "90/90 Hz concurrent eye & mouth tracking, true per-eye pupil diameter, EPI1 v2 independent channels",
+          "Includes rootless companion app (44 post-processing controls) plus PC Studio & LAN MJPEG camera streaming"
+        ]
+      },
+      "topology": {
+        "column": "headset",
+        "layer": "Magisk / Runtime Hook",
+        "outputs": ["picofacialbridge"]
+      },
+      "cliCmd": "picoet.sh dual --90hz"
+    },
+    {
+      "id": "picofacialbridge",
+      "channel": "CH02",
+      "name": "PicoFacialBridge",
+      "repo": "PicoFacialBridge",
+      "category": "tracking",
+      "side": "headset",
+      "rootLevel": "none",
+      "devices": ["4pro"],
+      "firmware": "PICO OS 5.13.7",
+      "goals": ["et"],
+      "installOrder": 20,
+      "license": "MIT",
+      "tagline": {
+        "zh": "免 Root 的 PICO 4 Pro 局域网眼动与面部追踪桥接应用，无需 Magisk 或 PICO Connect，可与 Virtual Desktop 同时运行。",
+        "en": "Rootless LAN eye & face tracking bridge for PICO 4 Pro. Runs alongside Virtual Desktop with no Magisk or PICO Connect required."
+      },
+      "highlights": {
+        "zh": [
+          "完全免 Root，前台服务常驻后台，与 Virtual Desktop 并行不抢占 OpenXR 会话",
+          "通过 UDP 9030 BridgeSplit 按源频率拆分发送眼动与面部数据，支持按需订阅",
+          "自动识别 PicoET-Enhance 增强模式，并支持双路独立原生视线客户端"
+        ],
+        "en": [
+          "Fully rootless Android app running quietly alongside Virtual Desktop without blocking OpenXR",
+          "Source-paced BridgeSplit protocol over UDP 9030 with on-demand channel subscription",
+          "Auto-detects PicoET-Enhance enhanced mode and supports standalone native gaze consumers"
+        ]
+      },
+      "topology": {
+        "column": "headset",
+        "layer": "Rootless APK",
+        "outputs": ["unifiedpicomodule"]
+      },
+      "cliCmd": "bridge --udp 9030 --split"
+    },
+    {
+      "id": "unifiedpicomodule",
+      "channel": "CH03",
+      "name": "UnifiedPicoModule",
+      "repo": "UnifiedPicoModule",
+      "category": "tracking",
+      "side": "pc",
+      "rootLevel": "none",
+      "devices": ["4pro"],
+      "firmware": "Windows 10/11 · VRCFT 5.4.5 / 6.0",
+      "goals": ["et"],
+      "installOrder": 30,
+      "license": "MIT",
+      "tagline": {
+        "zh": "面向 VRCFaceTracking 的统一 PICO 眼动与面部追踪接收模块，一个 DLL 自动兼容全部常见发送端。",
+        "en": "Unified VRCFaceTracking receiver module for PICO eye & face tracking — one DLL automatically handles every common sender."
+      },
+      "highlights": {
+        "zh": [
+          "单 DLL 同时兼容 VRCFaceTracking 5.4.5 与 Steam VRCFT 6.0",
+          "自动选源兼容 PicoFacialBridge (9030)、PICO Connect (29765) 与 Streaming Assistant (29763)",
+          "原生支持 PicoET-Enhance 逐眼独立 X v2 数据包、真实瞳孔与 PC 端后处理"
+        ],
+        "en": [
+          "Single DLL supports both VRCFaceTracking 5.4.5 and Steam VRCFT 6.0",
+          "Auto-switches across PicoFacialBridge (9030), PICO Connect (29765), and Streaming Assistant (29763)",
+          "Full support for PicoET-Enhance per-eye X v2 packets, true pupil data, and PC post-processing"
+        ]
+      },
+      "topology": {
+        "column": "pc",
+        "layer": "VRCFT Module",
+        "outputs": ["vrcft-enhance"]
+      },
+      "cliCmd": "vrcft-module --load UnifiedPicoModule.dll"
+    },
+    {
+      "id": "vrcft-enhance",
+      "channel": "CH04",
+      "name": "VRCFT-Enhance",
+      "repo": "VRCFT-Enhance",
+      "category": "tracking",
+      "side": "pc",
+      "rootLevel": "none",
+      "devices": ["4pro", "4", "neo3"],
+      "firmware": "Windows x64 · VRCFT 6.0 / 5.4.5",
+      "goals": ["et"],
+      "installOrder": 40,
+      "license": "Apache-2.0",
+      "tagline": {
+        "zh": "面向 VRCFaceTracking 的低延迟轮询、1 ms 定时器租约与完整快照一致性补丁，释放 90 Hz 眼嘴帧率。",
+        "en": "Low-latency 4 ms polling, 1 ms timer lease, and atomic snapshot consistency patch for VRCFaceTracking."
+      },
+      "highlights": {
+        "zh": [
+          "宿主轮询由官方 10 ms 缩至默认 4 ms，叠加进程内 1 ms 定时器租约",
+          "将 90 Hz 眼嘴输入的独立 OSC 输出从约 78 Hz 提升至 ~87–88 Hz",
+          "完整不可变快照传输与线程同步，消除中途撕裂及左外眉写入冲突"
+        ],
+        "en": [
+          "Cuts host poll interval from 10 ms to 4 ms with scoped 1 ms process timer lease",
+          "Raises effective unique OSC output on 90 Hz tracking streams from ~78 Hz to ~87–88 Hz",
+          "Atomic immutable snapshots and synchronized IPC eliminate torn frames and brow overwrite races"
+        ]
+      },
+      "topology": {
+        "column": "pc",
+        "layer": "VRCFT Host Patch",
+        "outputs": []
+      },
+      "cliCmd": "vrcft-patch --poll 4ms --timer 1ms"
+    },
+    {
+      "id": "picohandenhance",
+      "channel": "CH05",
+      "name": "PicoHandEnhance",
+      "repo": "PicoHandEnhance",
+      "category": "hand-streaming",
+      "side": "headset",
+      "rootLevel": "magisk",
+      "devices": ["4pro", "4", "neo3"],
+      "firmware": "PICO OS 5.13.7",
+      "goals": ["hand", "vd", "index"],
+      "installOrder": 15,
+      "license": "MIT",
+      "tagline": {
+        "zh": "在骁龙 XR2 Hexagon HTA 上原生运行 Quest 2 v2.10.0 热切换手部追踪，并提供系统级 OpenXR 手柄与手追多模态扩展。",
+        "en": "Native Hexagon HTA-accelerated Quest 2 v2.10.0 hot-swappable hand tracking and system-wide OpenXR simultaneous hands & controllers."
+      },
+      "highlights": {
+        "zh": [
+          "在头显高通 HTA 上原生运行 Quest 2 DETV62 + DPEV30MG 手追管线，1 帧热切原厂/Quest 引擎",
+          "通过 OpenXR 转发层系统级暴露 XR_META_simultaneous_hands_and_controllers",
+          "附带零权限免 Root 配套应用在线调参；仅分发开源代码，Quest 资产由脚本本地从自备固件提取"
+        ],
+        "en": [
+          "Runs Quest 2 DETV62 + DPEV30MG on Snapdragon XR2 HTA with 1-frame live swap to stock tracking",
+          "System-wide OpenXR layer exposing XR_META_simultaneous_hands_and_controllers",
+          "Zero-permission companion app for live tuning; pure OSS distribution with local asset extraction"
+        ]
+      },
+      "topology": {
+        "column": "headset",
+        "layer": "Magisk / HTA & OpenXR",
+        "outputs": ["vd-picoenhance", "picoindexbridge"]
+      },
+      "cliCmd": "hand-engine --hta quest2 --swap live"
+    },
+    {
+      "id": "vd-picoenhance",
+      "channel": "CH06",
+      "name": "VD-PicoEnhance",
+      "repo": "VD-PicoEnhance",
+      "category": "hand-streaming",
+      "side": "both",
+      "rootLevel": "zygisk",
+      "devices": ["4pro", "4"],
+      "firmware": "PICO OS 5.13.7 · VD 1.34.22 / 1.34.25",
+      "goals": ["vd", "hand"],
+      "installOrder": 25,
+      "license": "MIT",
+      "tagline": {
+        "zh": "为原版 Virtual Desktop 提供光学手追、Quest 式手部透视、眼动指针修正、3 倍码率与高画质档位解锁及手柄电量显示。",
+        "en": "Runtime Zygisk enhancement for unmodified Virtual Desktop: optical hand tracking, Quest-style hand passthrough, 3× bitrate & high-res tiers, gaze smoothing, and battery readout."
+      },
+      "highlights": {
+        "zh": [
+          "不改官方 APK：开放光学手追、Quest 式零拷贝手部透视与手柄⇄手追热切换",
+          "解锁 3 倍桌面/VR 码率上限及 Monster / Rampage / Unstoppable 高分辨率档位",
+          "支持 SteamVR 显示 PICO 手柄电量、眼动指针 One-Euro 平滑、手势直启 VD 与自动中文界面"
+        ],
+        "en": [
+          "Leaves official APK untouched: optical hand tracking, zero-copy hand passthrough, and hand/controller hot-swap",
+          "Unlocks 3× bitrate ceiling plus Monster, Rampage, and Unstoppable resolution presets",
+          "PICO controller battery in SteamVR, One-Euro gaze pointer smoothing, gesture cold-start, and Chinese UI"
+        ]
+      },
+      "topology": {
+        "column": "headset",
+        "layer": "Zygisk + OpenVR Driver",
+        "outputs": ["picoindexbridge"]
+      },
+      "cliCmd": "install-vd-picoenhance.ps1 --zygisk"
+    },
+    {
+      "id": "picoindexbridge",
+      "channel": "CH07",
+      "name": "PicoIndexBridge",
+      "repo": "PicoIndexBridge",
+      "category": "hand-streaming",
+      "side": "both",
+      "rootLevel": "zygisk",
+      "devices": ["4pro"],
+      "firmware": "PICO OS 5.13.7 · Windows 10/11 x64",
+      "goals": ["index"],
+      "installOrder": 35,
+      "license": "MIT",
+      "tagline": {
+        "zh": "在 PICO 原生系统、SteamVR 系统快捷键与光学手追热切换中无缝使用 Valve Index 指虎控制器，并内置蓝牙基站电源管理。",
+        "en": "Use Valve Index Knuckles seamlessly across native PICO OS, SteamVR shortcuts, and optical hand hot-swap — with built-in BLE base station power management."
+      },
+      "highlights": {
+        "zh": [
+          "无需启动 SteamVR 即可用 Index 指虎直操 PICO 原生桌面，含完整可动模型与分侧电量",
+          "进入/退出 SteamVR 自动交接 USB 接收器，统一接管指虎⇄光学手追自动拿放热切换",
+          "内置 WinRT BLE 管理 HTC 1.0 / Valve 2.0 基站休眠唤醒与 Windows 托盘控制台"
+        ],
+        "en": [
+          "Control native PICO OS directly with Index Knuckles before SteamVR starts, with animated models & battery",
+          "Automatic USB dongle handoff with SteamVR and unified Knuckles ⇄ optical hands pickup/putdown switching",
+          "Built-in WinRT BLE base station power control (1.0 & 2.0) and Windows tray dashboard"
+        ]
+      },
+      "topology": {
+        "column": "pc",
+        "layer": "Daemon + Zygisk + BLE",
+        "outputs": []
+      },
+      "cliCmd": "pib_daemon --lh 120hz --ble-auto"
+    },
+    {
+      "id": "picoregionswitch",
+      "channel": "CH08",
+      "name": "PicoRegionSwitch",
+      "repo": "PicoRegionSwitch",
+      "category": "system",
+      "side": "headset",
+      "rootLevel": "magisk",
+      "devices": ["4pro"],
+      "firmware": "CN PICO OS 5.13.7",
+      "goals": ["region"],
+      "installOrder": 50,
+      "license": "MIT",
+      "tagline": {
+        "zh": "在头显内免电脑、免重启离线切换 PICO 八个国区 / 全球区官方应用，两区数据银行完全独立保存。",
+        "en": "Switch all 8 official PICO CN / Global apps offline inside the headset with no reboot and fully isolated per-region data banks."
+      },
+      "highlights": {
+        "zh": [
+          "覆盖商店、用户中心、Matrix、运动中心、好友、Home、Avatar 与 Swift 体感八大官方应用",
+          "安装后离线免重启自由切换，双区应用数据完全隔离且保留本机原国区备份",
+          "不修改底层 ro.* 系统属性，安装前逐一校验系统框架与 APK SHA-256 保障安全"
+        ],
+        "en": [
+          "Switches Store, User Center, Matrix, Fitness, Friends, Home, Avatar, and Swift trackers",
+          "Offline, reboot-free region switching with isolated data banks and local stock CN backups",
+          "Never mutates ro.* system props; verifies SHA-256 checksums before touching any app"
+        ]
+      },
+      "topology": {
+        "column": "headset",
+        "layer": "Magisk / Region Panel",
+        "outputs": []
+      },
+      "cliCmd": "region-switch --bank global --offline"
+    },
+    {
+      "id": "picousb-quiet",
+      "channel": "CH09",
+      "name": "PicoUSB-Quiet",
+      "repo": "PicoUSB-Quiet",
+      "category": "system",
+      "side": "headset",
+      "rootLevel": "zygisk",
+      "devices": ["4pro", "4", "neo3"],
+      "firmware": "PICO OS (Android 10 / API 29)",
+      "goals": ["usb"],
+      "installOrder": 55,
+      "license": "MIT",
+      "tagline": {
+        "zh": "在 PICO OS（Android 10）上消除 USB 扩展坞重连时的「退出当前应用」弹窗和 USB 确认面板闪烁。",
+        "en": "Eliminate 'Exit current app' dialogs and UsbConfirmActivity flashes on PICO OS (Android 10) when USB hub devices re-enumerate."
+      },
+      "highlights": {
+        "zh": [
+          "无需方法 Hook 或修改 APK，在 system_server 两层分别消除退出弹窗与 0.2s 确认闪烁",
+          "内置 Cymple Link 与 Paper 眼追扩展坞规则，并支持通过 rules.txt 自定义扩展",
+          "Activity 规则纯内存生效，卸载重启即恢复原厂状态"
+        ],
+        "en": [
+          "Zero method hooks or APK mods — silences both exit dialogs and 0.2 s USB confirmation flashes in system_server",
+          "Ships with Cymple Link & Paper tracker rules and customizable rules.txt",
+          "In-memory Activity rules cleanly revert on module removal"
+        ]
+      },
+      "topology": {
+        "column": "headset",
+        "layer": "Zygisk / system_server",
+        "outputs": []
+      },
+      "cliCmd": "usb-quiet --rules rules.txt"
+    }
+  ],
+  "synergyTips": [
+    {
+      "id": "et-full-90hz",
+      "whenAll": ["picoet-enhance", "picofacialbridge"],
+      "title": {
+        "zh": "90 Hz 眼嘴全链路已打通",
+        "en": "Full 90 Hz Eye & Mouth Pipeline Ready"
+      },
+      "body": {
+        "zh": "PicoFacialBridge 会自动检测 PicoET-Enhance 增强模式并通过 UDP 9030 发送逐眼独立数据；PC 端搭配 UnifiedPicoModule + VRCFT-Enhance 可将 VRChat OSC 实测频率拉到 ~87–88 Hz。",
+        "en": "PicoFacialBridge auto-detects PicoET-Enhance and streams per-eye X v2 packets over UDP 9030. Pairing UnifiedPicoModule with VRCFT-Enhance pushes unique VRChat OSC output to ~87–88 Hz."
+      }
+    },
+    {
+      "id": "et-noroot",
+      "whenAll": ["picofacialbridge", "unifiedpicomodule"],
+      "whenNone": ["picoet-enhance"],
+      "title": {
+        "zh": "免 Root 眼动面捕组合",
+        "en": "Rootless Eye & Face Stack"
+      },
+      "body": {
+        "zh": "无需解锁或刷入 Magisk 即可在 Virtual Desktop 下并行输出眼动与面捕；如需真实瞳孔直径与 90/90 Hz 独立眼表情，日后 Root 后再叠加 PicoET-Enhance 即可无缝升级。",
+        "en": "Works alongside Virtual Desktop with zero root required. If you root later, adding PicoET-Enhance upgrades the exact same Bridge + UnifiedPicoModule pipeline to 90/90 Hz and true pupil data."
+      }
+    },
+    {
+      "id": "hand-vd-synergy",
+      "whenAll": ["picohandenhance", "vd-picoenhance"],
+      "title": {
+        "zh": "Quest 2 HTA 手追 × Virtual Desktop",
+        "en": "Quest 2 HTA Hands × Virtual Desktop"
+      },
+      "body": {
+        "zh": "PicoHandEnhance 在系统底层替换/热切换更高精度的 Quest 2 手追引擎，VD-PicoEnhance 将其直接桥接进 Virtual Desktop 并提供 Quest 式零拷贝手部透视。",
+        "en": "PicoHandEnhance upgrades the system-level tracking engine on XR2 HTA while VD-PicoEnhance surfaces it inside Virtual Desktop with Quest-style zero-copy hand passthrough."
+      }
+    },
+    {
+      "id": "index-mixedvr",
+      "whenAll": ["picoindexbridge"],
+      "title": {
+        "zh": "Index 指虎 MixedVR 协同说明",
+        "en": "Valve Index MixedVR Synergy"
+      },
+      "body": {
+        "zh": "PicoIndexBridge 已统一接管指虎 ⇄ 光学手追自动拿放热切换（无需旧版独立模块），搭配 VD-PicoEnhance 与 PicoHandEnhance 可获得最顺滑的指虎与手追混合体验；标定推荐使用 OpenVR-SpaceSync。",
+        "en": "PicoIndexBridge unifies Knuckles ⇄ optical hands pickup/putdown hot-switching. Pair with VD-PicoEnhance and PicoHandEnhance for the cleanest MixedVR loop; OpenVR-SpaceSync is recommended for calibration."
+      }
+    }
+  ],
+  "topologyLinks": [
+    { "from": "picoet-enhance", "to": "picofacialbridge", "protocol": "EPI1 v2 / SHM" },
+    { "from": "picofacialbridge", "to": "unifiedpicomodule", "protocol": "UDP 9030 BridgeSplit" },
+    { "from": "unifiedpicomodule", "to": "vrcft-enhance", "protocol": "VRCFT IPC · 4ms" },
+    { "from": "picohandenhance", "to": "vd-picoenhance", "protocol": "OpenXR / HTA SHM" },
+    { "from": "picohandenhance", "to": "picoindexbridge", "protocol": "Hand Lease / Hot-Swap" },
+    { "from": "vd-picoenhance", "to": "picoindexbridge", "protocol": "VD Stream / HANDL·R" }
+  ]
+}

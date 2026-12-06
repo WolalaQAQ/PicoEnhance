@@ -1,0 +1,1181 @@
+{
+  "generatedAt": "2026-12-06T04:15:09.066Z",
+  "owner": "WolalaQAQ",
+  "summary": {
+    "projectCount": 9,
+    "totalStars": 70,
+    "recentReleaseCount": 29,
+    "recentAssetDownloads": 1188,
+    "latestRelease": {
+      "projectId": "picohandenhance",
+      "projectName": "PicoHandEnhance",
+      "tag": "v1.0.1",
+      "publishedAt": "2026-12-05T08:31:00Z",
+      "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/tag/v1.0.1"
+    }
+  },
+  "repos": {
+    "picoet-enhance": {
+      "repo": "PicoET-Enhance",
+      "url": "https://github.com/WolalaQAQ/PicoET-Enhance",
+      "stars": 17,
+      "forks": 3,
+      "openIssues": 2,
+      "pushedAt": "2026-12-04T11:07:48Z",
+      "description": "Runtime per-eye gaze enhancement for PICO 4 Pro (Magisk module)",
+      "latestTag": "v2.9.0-beta.6",
+      "latestUrl": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/tag/v2.9.0-beta.6",
+      "latestPublishedAt": "2026-12-03T10:37:36Z"
+    },
+    "picofacialbridge": {
+      "repo": "PicoFacialBridge",
+      "url": "https://github.com/WolalaQAQ/PicoFacialBridge",
+      "stars": 21,
+      "forks": 2,
+      "openIssues": 1,
+      "pushedAt": "2026-12-02T19:19:32Z",
+      "description": "Rootless PICO 4 Pro eye and face tracking bridge for VRCFaceTracking, with independent transmission controls and English/Chinese UI.",
+      "latestTag": "v0.8.0",
+      "latestUrl": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/tag/v0.8.0",
+      "latestPublishedAt": "2026-12-02T19:24:48Z"
+    },
+    "unifiedpicomodule": {
+      "repo": "UnifiedPicoModule",
+      "url": "https://github.com/WolalaQAQ/UnifiedPicoModule",
+      "stars": 10,
+      "forks": 3,
+      "openIssues": 1,
+      "pushedAt": "2026-11-29T10:52:10Z",
+      "description": "PICO eye and face tracking module for VRCFaceTracking",
+      "latestTag": "v0.5.0-beta.1",
+      "latestUrl": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/tag/v0.5.0-beta.1",
+      "latestPublishedAt": "2026-11-29T10:53:42Z"
+    },
+    "vrcft-enhance": {
+      "repo": "VRCFT-Enhance",
+      "url": "https://github.com/WolalaQAQ/VRCFT-Enhance",
+      "stars": 2,
+      "forks": 0,
+      "openIssues": 0,
+      "pushedAt": "2026-11-25T20:47:49Z",
+      "description": "Unofficial patches for VRCFaceTracking: configurable host update rate (about 90 Hz eye-tracking OSC by default), timer resolution and threading fixes.",
+      "latestTag": "v1.1.0",
+      "latestUrl": "https://github.com/WolalaQAQ/VRCFT-Enhance/releases/tag/v1.1.0",
+      "latestPublishedAt": "2026-11-04T22:39:12Z"
+    },
+    "picohandenhance": {
+      "repo": "PicoHandEnhance",
+      "url": "https://github.com/WolalaQAQ/PicoHandEnhance",
+      "stars": 9,
+      "forks": 1,
+      "openIssues": 1,
+      "pushedAt": "2026-12-05T08:29:25Z",
+      "description": "Quest 2 v2.10.0 HTA hand tracking (hot-switchable) and OpenXR multimodal layer for PICO 4 Pro",
+      "latestTag": "v1.0.1",
+      "latestUrl": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/tag/v1.0.1",
+      "latestPublishedAt": "2026-12-05T08:31:00Z"
+    },
+    "vd-picoenhance": {
+      "repo": "VD-PicoEnhance",
+      "url": "https://github.com/WolalaQAQ/VD-PicoEnhance",
+      "stars": 7,
+      "forks": 1,
+      "openIssues": 0,
+      "pushedAt": "2026-12-04T11:07:36Z",
+      "description": "PICO hand tracking, hand passthrough and eye-gaze enhancement for the unmodified Virtual Desktop on PICO 4 Pro (Magisk/Zygisk)",
+      "latestTag": "v1.3.2",
+      "latestUrl": "https://github.com/WolalaQAQ/VD-PicoEnhance/releases/tag/v1.3.2",
+      "latestPublishedAt": "2026-12-04T10:14:07Z"
+    },
+    "picoindexbridge": {
+      "repo": "PicoIndexBridge",
+      "url": "https://github.com/WolalaQAQ/PicoIndexBridge",
+      "stars": 3,
+      "forks": 0,
+      "openIssues": 0,
+      "pushedAt": "2026-12-04T18:55:56Z",
+      "description": "Use Valve Index Controllers (Knuckles) natively on PICO 4 Pro OS, with generic SteamVR system controls, Knuckles <-> hand-tracking hot-switching, and BLE base-station power management.",
+      "latestTag": "v1.0.6",
+      "latestUrl": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/tag/v1.0.6",
+      "latestPublishedAt": "2026-12-04T19:04:04Z"
+    },
+    "picoregionswitch": {
+      "repo": "PicoRegionSwitch",
+      "url": "https://github.com/WolalaQAQ/PicoRegionSwitch",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "pushedAt": "2026-12-02T06:35:28Z",
+      "description": "Offline CN/global switching for eight PICO apps, with separate data banks and first-install recovery.",
+      "latestTag": "v0.6.1",
+      "latestUrl": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/tag/v0.6.1",
+      "latestPublishedAt": "2026-12-02T06:40:05Z"
+    },
+    "picousb-quiet": {
+      "repo": "PicoUSB-Quiet",
+      "url": "https://github.com/WolalaQAQ/PicoUSB-Quiet",
+      "stars": 1,
+      "forks": 0,
+      "openIssues": 0,
+      "pushedAt": "2026-11-25T20:47:53Z",
+      "description": "Magisk/Zygisk module for PICO OS: stop USB helper apps (Cymple Link, Paper) from interrupting VR apps when you plug or unplug the dock charger",
+      "latestTag": "v1.0.1",
+      "latestUrl": "https://github.com/WolalaQAQ/PicoUSB-Quiet/releases/tag/v1.0.1",
+      "latestPublishedAt": "2026-11-10T18:44:31Z"
+    }
+  },
+  "feed": [
+    {
+      "id": "picohandenhance-470153534",
+      "projectId": "picohandenhance",
+      "projectName": "PicoHandEnhance",
+      "channel": "CH05",
+      "repo": "PicoHandEnhance",
+      "tag": "v1.0.1",
+      "name": "PicoHandEnhance v1.0.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-05T08:31:00Z",
+      "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/tag/v1.0.1",
+      "body": "## English\n\n### Changes\n- **PICO Neo 3 (`A7H10`) installer & tooling support on PICO OS `5.13.7`**: Updated `magisk/customize.sh` to allow `A7H10` alongside `A8110` while keeping the strict `PICO OS 5.13.7` firmware check (`A8110` continues to verify the exact stock `libHandTracking.so` SHA-256; `A7H10` uses the fail-closed ELF + size + non-wrapper verification path).\n- **Multi-device ADB auto-selection**: Updated `scripts/prepare_assets.py` (and unit tests) to recognize `A7H10` / `PICOA7H10` in addition to `A8110` / `PICOA8110`.\n- **Documentation**: Updated English and Simplified Chinese READMEs to reflect compatibility with **PICO 4 / PICO 4 Pro** (`A8110`, excluding PICO 4 Ultra) and community-tested **PICO Neo 3** (`A7H10`) on `PICO OS 5.13.7`. Thanks to [@Deadofnothing](https://github.com/Deadofnothing) for testing and PR #1.\n\n### Notes\n- No changes to the native hand-tracking runtime, OpenXR multimodal layer, or companion app logic compared to `v1.0.0`. Existing **PICO 4 Pro** users on `v1.0.0` do not need to re-flash.\n\n## 简体中文\n\n### 变更内容\n- **安装脚本放行 PICO Neo 3（`A7H10`，限定 `PICO OS 5.13.7`）**：更新 `magisk/customize.sh`，在保持严格 `PICO OS 5.13.7` 系统版本校验的前提下同时放行 `A8110` 与 `A7H10`（`A8110` 继续校验原厂 `libHandTracking.so` 精确 SHA-256，`A7H10` 走 fail-closed ELF + 体积 + 非 wrapper 校验路径）。\n- **多设备 ADB 自动识别**：更新 `scripts/prepare_assets.py` 及单元测试，支持自动识别 `A7H10` / `PICOA7H10` 与 `A8110` / `PICOA8110`。\n- **双语文档同步**：更新中英文 README，补充 **PICO 4 / PICO 4 Pro**（`A8110`，不含 PICO 4 Ultra）与社区实测 **PICO Neo 3**（`A7H10`）在 `PICO OS 5.13.7` 上的兼容说明。感谢 [@Deadofnothing](https://github.com/Deadofnothing) 的测试与 PR #1。\n\n### 说明\n- 原生手追引擎、OpenXR 多模态层及配套应用核心逻辑相对 `v1.0.0` 无变更，已在 **PICO 4 Pro** 上使用 `v1.0.0` 的用户无需重刷。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1085,
+          "downloadCount": 0,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.1/LICENSE"
+        },
+        {
+          "name": "PicoHandEnhance-base-v1.0.1.zip",
+          "size": 1020842,
+          "downloadCount": 7,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.1/PicoHandEnhance-base-v1.0.1.zip"
+        },
+        {
+          "name": "PicoHandEnhance-v1.0.1.apk",
+          "size": 103366,
+          "downloadCount": 9,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.1/PicoHandEnhance-v1.0.1.apk"
+        },
+        {
+          "name": "prepare_assets.py",
+          "size": 85846,
+          "downloadCount": 5,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.1/prepare_assets.py"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 275,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.1/SHA256SUMS.txt"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoHandEnhance"
+    },
+    {
+      "id": "picoindexbridge-469592851",
+      "projectId": "picoindexbridge",
+      "projectName": "PicoIndexBridge",
+      "channel": "CH07",
+      "repo": "PicoIndexBridge",
+      "tag": "v1.0.6",
+      "name": "PicoIndexBridge v1.0.6",
+      "prerelease": false,
+      "publishedAt": "2026-12-04T19:04:04Z",
+      "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/tag/v1.0.6",
+      "body": "## English\n\n### Updates & Dependencies\n\n- **OpenHouse `liblh` updated to `v1.0.5`** (`third_party/openhouse` pinned to `efe5f3e186fc6444570b2415c2043b5a37878de4`):\n  - Updates the bundled standalone `lh.dll` runtime from OpenHouse `v1.0.4` to `v1.0.5`, bringing OpenHouse's tracking accuracy improvements, reduced latency and packet loss, Doorman 10-device & repeater firmware compatibility, and Valve Index Radio support when running outside SteamVR.\n  - Verified full compatibility with the OpenHouse `v1.0.5` SteamVR Lighthouse driver.\n- **Reproducible dependency & build pipeline**:\n  - Replaces the vendored ShadowHook 2.0.1 tree with the `headset/third_party/shadowhook` Git submodule (`v2.0.1-static.1`), switches PC C++ dependencies to `pc/vcpkg.json` manifest mode, and fetches pinned Valve OpenVR SDK headers automatically during CMake configuration.\n\n### Notes & Caveats\n\n- Headset native payloads (`.so` binaries and Zygisk loader) are unchanged from `v1.0.5`. Users already running `v1.0.5` on the headset only need to update the PC side with `install-pico-index-bridge.ps1 -PcOnly` (no headset reboot required).\n\n---\n\n## 简体中文\n\n### 更新与依赖升级\n\n- **OpenHouse `liblh` 升级至 `v1.0.5`**（`third_party/openhouse` 子模块锁定 `efe5f3e186fc6444570b2415c2043b5a37878de4`）：\n  - 将随包内置的独立追踪库 `lh.dll` 由 OpenHouse `v1.0.4` 升级至 `v1.0.5`，在脱离 SteamVR 直连时同步获得 OpenHouse 1.0.5 的追踪精度改进、低延迟与降丢包优化、Doorman 10 设备与中继器新固件兼容及 Valve Index 内置 Radio 支持。\n  - 已验证与 OpenHouse `v1.0.5` SteamVR 驱动完全兼容。\n- **构建与依赖可复现化**：\n  - 将内置的 ShadowHook 2.0.1 源码迁移为 `headset/third_party/shadowhook` Git 子模块（`v2.0.1-static.1`），PC 端 C++ 依赖切换为 `pc/vcpkg.json` 清单模式，并在 CMake 配置阶段自动获取锁定版本的 Valve OpenVR SDK 头文件。\n\n### 注意事项\n\n- 头显端原生载荷（各 `.so` 与 Zygisk 加载器）与 `v1.0.5` 完全一致。头显端已安装 `v1.0.5` 的用户可直接执行 `install-pico-index-bridge.ps1 -PcOnly` 仅升级 PC 端（无需重启头显）。",
+      "assets": [
+        {
+          "name": "PicoIndexBridge-v1.0.6.zip",
+          "size": 9865661,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/download/v1.0.6/PicoIndexBridge-v1.0.6.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 1833,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/download/v1.0.6/SHA256SUMS.txt"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoIndexBridge"
+    },
+    {
+      "id": "picoindexbridge-469011260",
+      "projectId": "picoindexbridge",
+      "projectName": "PicoIndexBridge",
+      "channel": "CH07",
+      "repo": "PicoIndexBridge",
+      "tag": "v1.0.5",
+      "name": "PicoIndexBridge v1.0.5",
+      "prerelease": false,
+      "publishedAt": "2026-12-04T10:34:39Z",
+      "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/tag/v1.0.5",
+      "body": "## English\n\n### Fixes & Hardening\n\n- **ReZygisk non-USAP ABI compatibility (memory-based Zygisk payload staging)**:\n  - Replaces cross-specialization payload FD carrying and `api->exemptFd()` in `headset/zygisk/src/module.cpp` with memory-based staging (`O_RDONLY | O_CLOEXEC | O_NOFOLLOW | O_NONBLOCK`, regular-file & 16 MiB bounds check, exact-size EOF verification, immediate `close()`, and atomic `mkostemp(..., O_CLOEXEC)` + `fchmod(0700)` + `rename()` publication in `postAppSpecialize`).\n  - Fixes injection failures under ReZygisk (`v1.0.0` / `515-333d423` and `main`) on non-USAP launches where ReZygisk's `void api_exempt_fd(int)` ABI mismatch caused even FDs to be misclassified as `exemptFd` failures.\n- **Loader & packaging hardening**:\n  - Reads authentication tokens into a local buffer and publishes to `g_token` only after a complete, non-truncated read passes 64-hex validation; rejects oversized `bridge.conf` files instead of parsing a truncated prefix.\n  - Labels `$MODPATH/config/token.txt` with `u:object_r:system_file:s0` in `customize.sh` and `service.sh` for SELinux Enforcing readability.\n  - Fails closed on non-`ENOENT` `killswitch` lookup errors, rejects overlong supplied `app_data_dir` values without silently redirecting to user 0, preserves primary `dlerror()` across the `__loader_dlopen` fallback, guards `api_`/`env_`/`is_child_zygote`, and enforces the 16 MiB loader payload bound during `headset/build_headset.ps1` packaging.\n\n### Notes & Caveats\n\n- This update changes the headset Zygisk loader (`zygisk/arm64-v8a.so`). Users upgrading the headset module should reboot the headset once after installing.\n- PC daemon, SteamVR observer driver, and tray GUI behavior are unchanged from `v1.0.4`.\n- Verified on PICO 4 Pro / PICO OS 5.13.7 (SELinux Enforcing) with ReZygisk `v1.0.0 (515-333d423-release)`: all four target processes (`com.pico.xr.openxr_runtime`, `com.picoxr.xrshell`, `com.pvr.vrshell`, `com.picovr.settings`) stage and initialize cleanly with zero SELinux denials.\n\n---\n\n## 简体中文\n\n### 修复与加固\n\n- **ReZygisk 非 USAP 路径 ABI 兼容（Zygisk 内存暂存重构）**：\n  - 将 `headset/zygisk/src/module.cpp` 的载荷暂存由跨特化 FD 传递与 `api->exemptFd()` 重构为内存暂存（`O_RDONLY | O_CLOEXEC | O_NOFOLLOW | O_NONBLOCK`、普通文件与 16 MiB 上限及精确长度 EOF 校验、立即关闭 FD；`postAppSpecialize` 内经 `mkostemp(..., O_CLOEXEC)` + `fchmod(0700)` + `rename()` 原子落盘并全路径释放）。\n  - 修复在 ReZygisk（`v1.0.0` / `515-333d423` 及 `main`）非 USAP 启动路径下，因 ReZygisk `void api_exempt_fd(int)` ABI 差异导致偶数 FD 被误判失败、跳过注入的问题。\n- **加载器与打包加固**：\n  - 改为先读入局部缓冲并通过完整无截断的 64 位十六进制校验后再发布认证密钥，避免读失败残留半截前缀；超长 `bridge.conf` 直接拒绝不再截断解析。\n  - 在 `customize.sh` 与 `service.sh` 中为 `$MODPATH/config/token.txt` 显式设置 `u:object_r:system_file:s0` 标签以兼容 SELinux Enforcing。\n  - `killswitch` 遇非 `ENOENT` 查询错误改为 fail-closed；传入超长 `app_data_dir` 直接拒绝不再静默回退至 user 0；`__loader_dlopen` 回退期间保留原始 `dlerror()`；补全 `api_`/`env_`/`is_child_zygote` 守卫，并在 `headset/build_headset.ps1` 打包前强制校验 4 个载荷 `.so` 均不超过 16 MiB。\n\n### 注意事项\n\n- 本次更新涉及头显端 Zygisk 加载器（`zygisk/arm64-v8a.so`），升级头显模块后需重启一次头显使其生效。\n- PC 端守护进程、SteamVR 观察驱动与托盘 GUI 功能与 `v1.0.4` 一致。\n- 已在 PICO 4 Pro / PICO OS 5.13.7（SELinux Enforcing）与 ReZygisk `v1.0.0 (515-333d423-release)` 上验证：全部 4 个目标进程（`com.pico.xr.openxr_runtime`、`com.picoxr.xrshell`、`com.pvr.vrshell`、`com.picovr.settings`）均正常内存暂存并完成初始化，零 SELinux 拒绝。",
+      "assets": [
+        {
+          "name": "PicoIndexBridge-v1.0.5.zip",
+          "size": 9660903,
+          "downloadCount": 5,
+          "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/download/v1.0.5/PicoIndexBridge-v1.0.5.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 1833,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/download/v1.0.5/SHA256SUMS.txt"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoIndexBridge"
+    },
+    {
+      "id": "vd-picoenhance-468985023",
+      "projectId": "vd-picoenhance",
+      "projectName": "VD-PicoEnhance",
+      "channel": "CH06",
+      "repo": "VD-PicoEnhance",
+      "tag": "v1.3.2",
+      "name": "VD-PicoEnhance v1.3.2",
+      "prerelease": false,
+      "publishedAt": "2026-12-04T10:14:07Z",
+      "url": "https://github.com/WolalaQAQ/VD-PicoEnhance/releases/tag/v1.3.2",
+      "body": "## English\n\n### Changes & Fixes\n- Fix Zygisk injection failing under ReZygisk (`v1.0.0` / `515-333d423` and `main`) on non-USAP launches (`nativeForkAndSpecialize`): ReZygisk's `api_exempt_fd(int)` returns `void` instead of `bool`, causing `api->exemptFd(fd)` to read the uninitialized return register (`w0`) and reject even file descriptors.\n- Replace cross-specialization payload FD carrying and `api->exemptFd()` with memory-based payload staging in `zygisk/jni/module.cpp`:\n  - Read present payload files into memory during `preAppSpecialize` (`O_RDONLY | O_CLOEXEC | O_NOFOLLOW | O_NONBLOCK`, validating regular files, non-empty required/mesh payloads, exact-size EOF, 16 MiB per-file cap, and 32 MiB per-launch budget) and close every module FD immediately.\n  - Write buffered payloads atomically in `postAppSpecialize` (`mkostemp(..., O_CLOEXEC)` + `rename`), use atomic no-overwrite `link()` + `unlink()` for `hand_mesh_fb.bin` without ever unlinking an existing user mesh, and free all staged buffers on every exit path.\n  - Preserve the primary `dlerror()` across the `__loader_dlopen` anonymous-namespace fallback and keep `RTLD_NOLOAD` handles alive through the fallback call.\n- Harden `zygisk/jni/vd_capability.cpp` and `zygisk/build.ps1`: add `O_NONBLOCK` and size bounds to module/payload opens, scope `-DANDROID_STL=none` + `-fno-threadsafe-statics` cleanly to the Zygisk injector (shrinking `arm64-v8a.so` from ~270 KB to ~29 KB with zero `libc++abi` exports), validate staged payload sizes before packaging, and add freestanding host unit tests (`tools/checks/test_memory_staging.py`).\n\n### Design Rationale\n- Buffering ~426 KB of VD payloads (or ~70 KB for Shell) in memory during `preAppSpecialize` eliminates all reliance on `exemptFd()` and Zygote FD sanitization across Magisk Zygisk, ReZygisk, NeoZygisk, and Zygisk Next, regardless of whether USAP is enabled or disabled.\n- Using `link()` + `unlink()` for `hand_mesh_fb.bin` guarantees an existing or concurrently created user mesh is never overwritten or removed.\n\n### Notes & Caveats\n- This update changes the Zygisk injector (`arm64-v8a.so`), so reboot the headset once after installing.\n- Existing PC Virtual Desktop Streamer `1.34.25.0` battery patches do not need to be re-applied; saved `streaming_limits.txt`, `system_gestures.txt`, and `hand_mesh_fb.bin` are preserved.\n- Verified on PICO 4 Pro / PICO OS 5.13.7 (SELinux Enforcing) with ReZygisk `v1.0.0 (515-333d423-release)` and Virtual Desktop `1.34.25.0` (`10728`) under both default USAP enabled and forced USAP disabled (`nativeForkAndSpecialize`) paths.\n\n## Chinese (Simplified)\n\n### 变更与修复\n- 修复在 ReZygisk（`v1.0.0` / `515-333d423` 及当前 `main`）下，应用走非 USAP 启动路径（`nativeForkAndSpecialize`）时因 ABI 差异导致注入跳过的问题：ReZygisk 的 `api_exempt_fd(int)` 返回 `void` 而非 `bool`，导致调用 `api->exemptFd(fd)` 时读取未设置的返回值寄存器（`w0`），遇到偶数文件描述符即误判失败。\n- 将 `zygisk/jni/module.cpp` 的载荷暂存全面重构为内存暂存，彻底移除 `api->exemptFd()` 与跨特化文件描述符传递：\n  - 在 `preAppSpecialize` 阶段以 `O_RDONLY | O_CLOEXEC | O_NOFOLLOW | O_NONBLOCK` 打开并校验载荷（普通文件、必填及内置网格非空、精确长度 EOF、单文件 16 MiB 上限与单次启动 32 MiB 总预算），完整读入堆内存后立即关闭所有模块 FD。\n  - 在 `postAppSpecialize` 阶段以 `mkostemp(..., O_CLOEXEC)` + `rename` 原子落盘；对 `hand_mesh_fb.bin` 改用 `link()` + `unlink()` 原子无覆盖安装且绝不删除已有用户网格；每条成功/错误退出路径均立即释放缓冲。\n  - 在 `__loader_dlopen` 匿名命名空间回退期间保留初始 `dlerror()` 并保持 `RTLD_NOLOAD` 句柄存活至调用结束。\n- 加固 `zygisk/jni/vd_capability.cpp` 与 `zygisk/build.ps1`：为模块文件读取补齐 `O_NONBLOCK` 与大小上限校验；将 `-DANDROID_STL=none` 与 `-fno-threadsafe-statics` 精准限定于 Zygisk 注入器（`arm64-v8a.so` 从约 270 KB 精简至约 29 KB，零 `libc++abi` 导出）；打包前强制校验载荷大小上限，并新增内存暂存主机单元测试（`tools/checks/test_memory_staging.py`）。\n\n### 设计理由\n- 在 `preAppSpecialize` 阶段直接缓冲约 426 KB 的 VD 载荷（Shell 仅约 70 KB），可彻底摆脱对 `exemptFd()` 与 Zygote FD 清理机制的依赖，无论设备处于 Magisk 内置 Zygisk、ReZygisk、NeoZygisk 还是开启/关闭 USAP 池，均能保持一致行为。\n- 对 `hand_mesh_fb.bin` 使用 `link()` + `unlink()` 原子无覆盖发布，确保用户自定义网格在任何并发或缺少内置网格场景下都不会被覆盖或误删。\n\n### 注意事项\n- 本次更新涉及 Zygisk 注入器（`arm64-v8a.so`），安装后需重启一次头显使其生效。\n- PC 端 Virtual Desktop Streamer `1.34.25.0` 的手柄电量补丁无需重复修补；头显已保存的 `streaming_limits.txt`、`system_gestures.txt` 与 `hand_mesh_fb.bin` 会自动保留。\n- 已在 PICO 4 Pro / PICO OS 5.13.7（SELinux Enforcing）、ReZygisk `v1.0.0 (515-333d423-release)` 与 Virtual Desktop `1.34.25.0`（`10728`）上，于默认开启 USAP 与强制关闭 USAP（`nativeForkAndSpecialize`）双路径实机验证通过。",
+      "assets": [
+        {
+          "name": "VD-PicoEnhance-v1.3.2.zip",
+          "size": 576879,
+          "downloadCount": 5,
+          "url": "https://github.com/WolalaQAQ/VD-PicoEnhance/releases/download/v1.3.2/VD-PicoEnhance-v1.3.2.zip"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/VD-PicoEnhance"
+    },
+    {
+      "id": "picoindexbridge-468455030",
+      "projectId": "picoindexbridge",
+      "projectName": "PicoIndexBridge",
+      "channel": "CH07",
+      "repo": "PicoIndexBridge",
+      "tag": "v1.0.4",
+      "name": "PicoIndexBridge v1.0.4",
+      "prerelease": false,
+      "publishedAt": "2026-12-03T22:50:20Z",
+      "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/tag/v1.0.4",
+      "body": "## English\n\n### Features\n\n- **Experimental `OpenVR-SpaceCalibrator` head-tracker mount compatibility**:\n  - Adds read-only discovery of `HKCU\\Software\\Classes\\Local Settings\\Software\\OpenVR-SpaceCalibrator` (`Config`) for Continuous Calibration profiles with a saved `relative_transform` (`hyblocker/OpenVR-SpaceCalibrator` v1.5.x format), supporting both standard (`target=lighthouse`) and inverted (`reference=lighthouse`) configurations with scale conversion.\n  - Resolves head-tracker mount calibration in priority order: **manual `mount.override_spacesync: true` → valid `SpaceSync` mount → valid `OpenVR-SpaceCalibrator` mount** (matching `head_tracker_serial` exactly when specified), and automatically refreshes mount calibration and SteamVR device roles when SteamVR exits.\n  - Updates the status API (`align.mount_source`, `align.mount_spacecal_uncalibrated`), tray panel, Settings window, and sanitized diagnostics export to display the active calibration source (`SpaceSync` / `SpaceCalibrator` / `Manual`) and show targeted guidance when a `SpaceCalibrator` profile has not yet converged a relative mount.\n- **OpenHouse Git submodule & license bundling**:\n  - Migrates `YusufOzmen01/openhouse` (`liblh`, pinned `v1.0.4`) to the `third_party/openhouse` Git submodule for single-source-of-truth builds across local development and GitHub Actions, and bundles `pc/OPENHOUSE-LICENSE.txt` alongside `pc/lh.dll` in release archives.\n  - Adds an Acknowledgments section in `README.md` and `README_zh.md` crediting upstream open-source projects and authors.\n\n### Fixes & Hardening\n\n- Rejects incomplete `SpaceSync` profiles missing saved `rel_q*`/`rel_t*` fields so they no longer fall back to a zero-offset identity mount or mask a valid `SpaceCalibrator` calibration.\n- Enforces positive HMD/tracker model checks on `SpaceCalibrator` auto-discovery, rejects out-of-range scales and malformed manual mounts, and retries transient Windows registry `ERROR_MORE_DATA` reads while preserving live mounts and SteamVR roles on read/scan failures.\n\n### Notes & Caveats\n\n- **`OpenVR-SpaceCalibrator` support is experimental and has not yet been extensively tested on real hardware; `OpenVR-SpaceSync` remains recommended for daily use.**\n- Headset native payloads are unchanged from `v1.0.2` / `v1.0.3`. Users already running `v1.0.2` or `v1.0.3` on the headset can update the PC side directly with `install-pico-index-bridge.ps1 -PcOnly` (no headset reboot required).\n\n---\n\n## 简体中文\n\n### 新增功能\n\n- **实验性兼容 `OpenVR-SpaceCalibrator` 头戴安装标定**：\n  - 新增只读读取 `HKCU\\Software\\Classes\\Local Settings\\Software\\OpenVR-SpaceCalibrator`（`Config`）中的连续标定相对变换（兼容 `hyblocker/OpenVR-SpaceCalibrator` v1.5.x 格式），支持标准（`target=lighthouse`）与反向（`reference=lighthouse`）配置及尺度换算。\n  - 头戴标定解析优先级统一为 **手动 `mount.override_spacesync: true` → 有效 `SpaceSync` 标定 → 有效 `OpenVR-SpaceCalibrator` 标定**（指定 `head_tracker_serial` 时按精确序列号匹配），并在退出 SteamVR 时自动刷新头戴标定与 SteamVR 设备角色。\n  - 状态接口（`align.mount_source`、`align.mount_spacecal_uncalibrated`）、托盘状态面板、设置窗口与脱敏诊断导出同步支持展示标定来源（`SpaceSync` / `SpaceCalibrator` / `手动`），并在检测到 `SpaceCalibrator` 尚未保存相对标定时给出明确引导。\n- **OpenHouse Git Submodule 化与许可随包分发**：\n  - 将 `YusufOzmen01/openhouse`（`liblh`，锁定 `v1.0.4`）迁入仓库 `third_party/openhouse` Git Submodule，统一本地构建与 GitHub Actions 版本来源，并在发布包 `pc/lh.dll` 同目录随附 `pc/OPENHOUSE-LICENSE.txt`。\n  - 在中英文 README 中补充社区开源项目与开发者鸣谢章节。\n\n### 修复与加固\n\n- 拒绝缺少 `rel_q*`/`rel_t*` 的不完整 `SpaceSync` 配置，避免误退化为零偏移单位变换或遮蔽有效的 `SpaceCalibrator` 标定。\n- 对 `SpaceCalibrator` 自动识别补充正向头显/定位器模型校验，拒绝非法或越界 `scale` 与异常手动标定参数，并在注册表瞬时读取异常（支持 `ERROR_MORE_DATA` 重试）或目录扫描失败时保留既有有效标定与角色缓存。\n\n### 注意事项\n\n- **`OpenVR-SpaceCalibrator` 兼容支持为实验性功能，尚未经过充分实机测试，日常使用仍推荐优先使用 `OpenVR-SpaceSync`。**\n- 头显端原生模块与 `v1.0.2` / `v1.0.3` 一致，已在头显安装 `v1.0.2` 或 `v1.0.3` 的用户可直接运行 `install-pico-index-bridge.ps1 -PcOnly` 仅升级 PC 端（无需重启头显）。",
+      "assets": [
+        {
+          "name": "PicoIndexBridge-v1.0.4.zip",
+          "size": 9657502,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/download/v1.0.4/PicoIndexBridge-v1.0.4.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 1833,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/download/v1.0.4/SHA256SUMS.txt"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoIndexBridge"
+    },
+    {
+      "id": "picoet-enhance-467587798",
+      "projectId": "picoet-enhance",
+      "projectName": "PicoET-Enhance",
+      "channel": "CH01",
+      "repo": "PicoET-Enhance",
+      "tag": "v2.9.0-beta.6",
+      "name": "PicoET-Enhance v2.9.0-beta.6",
+      "prerelease": true,
+      "publishedAt": "2026-12-03T10:37:36Z",
+      "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/tag/v2.9.0-beta.6",
+      "body": "## English\n\n### Features\n- **Pure-Rust on-device personal LoRA fine-tuning (up to all 50 morph targets)**: Added a built-in personal model fine-tuning engine (`Burn` + `WGPU/DX12` GPU with automatic `burn-flex` CPU fallback) directly inside PC Studio—no Python, PyTorch, or CUDA toolkit required. Fine-tunes the Lite v2 base model (`pico_mouth50_lite_v2.onnx`) across three scopes: **6-channel Tongue** (~1 min guided capture), **24-channel Curated** (~2 min), and **Full 50-channel** (~4 min), using matching guided presets on the Capture page.\n- **Zero-overhead merged ONNX export & safe holdout validation**: Rank-16 LoRA adapters are merged back into a standard standalone `.onnx` + `.json` model pair so live inference keeps the exact same ~1.2 ms DirectML / ~8 ms CPU latency and full FONC online drift calibration. Chronological holdout validation automatically keeps Epoch 0 if fine-tuning does not improve the holdout score, and exported personal models carry distinct `model_id`s so legacy feature-head profiles stay cleanly isolated.\n- **Personal model lifecycle & VR-wearer UX**: Added a dedicated Personal Fine-Tuning workflow on the Calibration page with automatic stopping of live tracking before GPU training, real-time progress and non-blocking cancellation, one-click activate / restore Lite v2 base / delete management, and safeguards preventing stacking personal fine-tuning onto an already-personalized model.\n\n### Notes & Caveats\n- `versionCode` is 38. Headset native hooks and the companion app have no functional changes from `v2.9.0-beta.5`; headsets already on `v2.9.0-beta.5` only need to update PC Studio on Windows.\n- Existing Lite v2 base model weights, calibration profiles, recordings, and settings are preserved across upgrades.\n- Because PC Studio now embeds the pure-Rust WGPU/CPU fine-tuning runtime, `PicoET-PC-Studio.exe` increases from ~9.8 MB to ~44.5 MB uncompressed.\n\n## 简体中文\n\n### 新功能\n- **纯 Rust 本机个人 LoRA 微调（最高覆盖全 50 形态键）**：在 PC Studio 中直接内置个人模型微调引擎（基于 `Burn` + `WGPU/DX12` 显卡加速，无硬件显卡时自动回退至 `burn-flex` 纯 CPU 计算），无需安装 Python、PyTorch 或 CUDA 工具链。基于默认轻量版 v2 基座模型（`pico_mouth50_lite_v2.onnx`）提供三档微调范围——**舌部 6 通道**（约 1 分钟引导录制）、**精选 24 通道**（约 2 分钟）与**全量 50 通道**（约 4 分钟），并在「采集」页提供配套引导录制预设。\n- **零额外开销的合并 ONNX 导出与留出集守门**：微调结束后自动将 rank-16 LoRA 权重合并回标准独立 `.onnx` + `.json` 文件，实机推理保持与基座一致的 ~1.2 ms DirectML / ~8 ms CPU 延迟及完整 FONC 在线漂移校准。训练内置按时间顺序的留出集验证，若微调未提升留出集得分则自动保留基座（Epoch 0）；导出的个人模型分配独立 `model_id`，与原个人特征头档案隔离互不串扰。\n- **个人模型全生命周期管理与佩戴体验优化**：在「校准」页新增完整的个人模型微调卡片，支持微调前自动释放实时追踪、实时阶段与轮次进度、非阻塞取消，以及个人模型一键启用、还原基座与删除管理，并自动拦截在个人模型上重复套娃微调。\n\n### 说明与注意事项\n- `versionCode` 为 38。头显端原生 hook 与配套应用相对 `v2.9.0-beta.5` 无功能变动，已升级至 `v2.9.0-beta.5` 的头显仅需更新 Windows 端 PC Studio。\n- 升级完整保留已有轻量版 v2 基座模型、个人校准档案、录制数据与全部配置。\n- 因内置了纯 Rust WGPU/CPU 微调运行时，`PicoET-PC-Studio.exe` 未压缩单文件体积由约 9.8 MB 增至约 44.5 MB。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1105,
+          "downloadCount": 0,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.6/LICENSE"
+        },
+        {
+          "name": "magisk-picoet-enhance-v2.9.0-beta.6.zip",
+          "size": 2826569,
+          "downloadCount": 12,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.6/magisk-picoet-enhance-v2.9.0-beta.6.zip"
+        },
+        {
+          "name": "magisk-picoet-enhance-v2.9.0-beta.6.zip.sha256",
+          "size": 107,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.6/magisk-picoet-enhance-v2.9.0-beta.6.zip.sha256"
+        },
+        {
+          "name": "PicoET-PC-Studio-Setup-v2.9.0-beta.6.exe",
+          "size": 26823325,
+          "downloadCount": 7,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.6/PicoET-PC-Studio-Setup-v2.9.0-beta.6.exe"
+        },
+        {
+          "name": "PicoET-PC-Studio-Setup-v2.9.0-beta.6.exe.sha256",
+          "size": 108,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.6/PicoET-PC-Studio-Setup-v2.9.0-beta.6.exe.sha256"
+        },
+        {
+          "name": "picoet-pc-studio-v2.9.0-beta.6.zip",
+          "size": 33154500,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.6/picoet-pc-studio-v2.9.0-beta.6.zip"
+        },
+        {
+          "name": "picoet-pc-studio-v2.9.0-beta.6.zip.sha256",
+          "size": 102,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.6/picoet-pc-studio-v2.9.0-beta.6.zip.sha256"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 20001,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.6/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoET-Enhance"
+    },
+    {
+      "id": "picoet-enhance-466915412",
+      "projectId": "picoet-enhance",
+      "projectName": "PicoET-Enhance",
+      "channel": "CH01",
+      "repo": "PicoET-Enhance",
+      "tag": "v2.9.0-beta.5",
+      "name": "PicoET-Enhance v2.9.0-beta.5",
+      "prerelease": true,
+      "publishedAt": "2026-12-02T21:27:06Z",
+      "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/tag/v2.9.0-beta.5",
+      "body": "## English\n\n### Fixed\n- **Headset LAN streaming resilience under heavy Wi-Fi load**: Prevented false disconnects during high-bitrate Virtual Desktop streaming (300–500 Mbps). `ptj_ipc_daemon` now monitors kernel send-queue depth (`TIOCOUTQ`), drops superseded frames before writing to a congested socket, expands `SO_SNDBUF` to 256 KB with a 5 s send timeout, offloads `LABELS`/`EYES` writes to a dedicated writer thread, polls closed stock subscribers immediately while preserving healthy incumbents, and holds the tracking lease for a 5 s grace period on disconnects so fast reconnects avoid cold-restarting the headset cameras.\n- **PC Studio automatic reconnection, PSL1 recovery & Cymple eye relay hardening**: Live whole-mouth tracking, PSL1 stock results, and Cymple eye relay now automatically reconnect with exponential backoff (0.5–5 s) and cancellable, identity-verified LAN rediscovery (strictly matching session identity without switching to a different headset). Single corrupt JPEG frames no longer terminate live tracking or poison managed recording errors, `sync_clock` tolerates transient `PING` drops while failing fast on unreachable hosts, and clock drift uncertainty is unified across frame and stock freshness checks.\n- **Recording integrity & startup safety**: Hardened managed and guided recording startup with transactional commit/rollback and generation-verified readiness, preserved receive/capture timestamps to prevent queue backlog from mislabeling poses, added strict baseline and progressive `400×400` JPEG validation before archiving (quarantining corrupt or truncated payloads and aborting on sustained corrupt streams), and separated full-status guide freshness from expression polling and tab wakeups.\n- **Windows packaging & external-user UX**: Hardened the Windows installer, portable packaging, update checking, and runtime error guidance (clearer model download and Visual C++ runtime diagnostics, cleaner settings discard behavior, and hidden unavailable training actions for end users).\n- **Warm-dark UI & icon refresh across headset panel and PC Studio**: Unified both the on-headset **PicoET-Enhance** companion app and **PicoET PC Studio** on the warm-dark visual language and updated app icon, and cleared PICO Dock's icon cache during Magisk installation so upgrades display the new icon immediately.\n\n### Notes & Caveats\n- `versionCode` is 37. The `PTJIPC5` shared-memory layout, `PTJ1` / `PSL1` / `PSE1` wire protocols, and default Lite v2 model weights (`pico_mouth50_lite_v2.onnx`, 22 MB FP32) are unchanged; existing model files, calibration profiles, and settings survive upgrades.\n- Both the headset Magisk module and PC Studio are updated in `v2.9.0-beta.5`; update both sides for full Wi-Fi jitter tolerance and automatic reconnect recovery.\n\n## 简体中文\n\n### 修复\n- **高码率 Wi-Fi 串流下的头显局域网防断连**：解决 Virtual Desktop 300–500 Mbps 高码率串流期间局域网相机频繁误断连的问题。头显端 `ptj_ipc_daemon` 现通过内核发送队列深度（`TIOCOUTQ`）做拥塞门控，在拥塞时丢弃过时帧而非强写阻塞；发送缓冲扩至 256 KB、流发送超时放宽至 5 秒；`LABELS`/`EYES` 结果改由独立发送线程异步写出，并在主循环直接 `poll` 监听断开以便即时回收旧连接（同时遵守单订阅约定、不踢掉健康在线连接）；最后一个客户端断开后保留 5 秒追踪租约宽限期，短时闪断重连无需冷重启相机。\n- **PC Studio 自动重连、PSL1 自愈与 Cymple 双眼转发稳定性**：实时整嘴追踪、PSL1 原厂结果订阅与 Cymple 双眼转发现支持 0.5–5 秒指数退避自动重连，以及可取消、按会话身份严格匹配的局域网重新发现（不会静默切到其他头显）。单帧损坏 JPEG 不再中断实时追踪或污染录制错误；时钟同步兼容偶发丢包并在不可达 IP 上快速失败；时钟漂移不确定度在视频帧与原厂结果新鲜度判定中保持一致。\n- **录制数据完整性与启动原子性**：为受控与引导录制引入事务化启动／回滚与按连接代数校验的就绪机制；在录制队列中保留帧到达与采集时间戳，防止磁盘或解码积压导致动作标签错位；归档落盘前对基线与渐进式 `400×400` JPEG 执行严格解码校验（隔离截断或损坏帧，并在连续损坏时主动中止）；将引导状态新鲜度与高频表情轮询及窗口唤醒解耦。\n- **Windows 打包与外部用户使用体验**：完善 Windows 安装包、便携包、更新检查与运行期错误提示（区分模型下载与 VC++ 运行库报错、优化设置放弃逻辑，并向普通用户隐藏不可用的本地训练入口）。\n- **头显伴侣应用与 PC Studio 暖暗色视觉统一及 Dock 图标缓存清理**：将头显伴侣应用与 PC Studio 界面及图标统一升级为暖暗色设计语言，并在 Magisk 安装阶段自动清理 PICO Dock 图标缓存，升级后即可直接显示新图标。\n\n### 说明与注意事项\n- `versionCode` 为 37。`PTJIPC5` 共享内存布局、`PTJ1` / `PSL1` / `PSE1` 线协议及默认轻量模型权重（Lite v2，22 MB FP32）均无变化，升级保留已有模型文件、个人校准档案与全部配置。\n- 本版本同时更新头显 Magisk 模块与 PC Studio，建议两端一并更新以获得完整的高负载 Wi-Fi 抗抖动与自动重连能力。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1105,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.5/LICENSE"
+        },
+        {
+          "name": "magisk-picoet-enhance-v2.9.0-beta.5.zip",
+          "size": 2826427,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.5/magisk-picoet-enhance-v2.9.0-beta.5.zip"
+        },
+        {
+          "name": "magisk-picoet-enhance-v2.9.0-beta.5.zip.sha256",
+          "size": 107,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.5/magisk-picoet-enhance-v2.9.0-beta.5.zip.sha256"
+        },
+        {
+          "name": "PicoET-PC-Studio-Setup-v2.9.0-beta.5.exe",
+          "size": 20660313,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.5/PicoET-PC-Studio-Setup-v2.9.0-beta.5.exe"
+        },
+        {
+          "name": "PicoET-PC-Studio-Setup-v2.9.0-beta.5.exe.sha256",
+          "size": 108,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.5/PicoET-PC-Studio-Setup-v2.9.0-beta.5.exe.sha256"
+        },
+        {
+          "name": "picoet-pc-studio-v2.9.0-beta.5.zip",
+          "size": 22813611,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.5/picoet-pc-studio-v2.9.0-beta.5.zip"
+        },
+        {
+          "name": "picoet-pc-studio-v2.9.0-beta.5.zip.sha256",
+          "size": 102,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.5/picoet-pc-studio-v2.9.0-beta.5.zip.sha256"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 19704,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.5/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoET-Enhance"
+    },
+    {
+      "id": "picoet-enhance-466908543",
+      "projectId": "picoet-enhance",
+      "projectName": "PicoET-Enhance",
+      "channel": "CH01",
+      "repo": "PicoET-Enhance",
+      "tag": "v2.8.2",
+      "name": "PicoET-Enhance v2.8.2",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T21:20:53Z",
+      "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/tag/v2.8.2",
+      "body": "## English\n\n### Fixed\n- **Headset LAN streaming resilience under heavy Wi-Fi load**: Prevented false disconnects during high-bitrate Virtual Desktop streaming (300–500 Mbps). `ptj_ipc_daemon` now monitors kernel send-queue depth (`TIOCOUTQ`), drops superseded frames before writing to a congested socket, expands `SO_SNDBUF` to 256 KB with a 5 s send timeout, offloads `LABELS`/`EYES` writes to a dedicated writer thread, polls closed stock subscribers immediately while preserving healthy incumbents, and holds the tracking lease for a 5 s grace period on disconnects so fast reconnects avoid cold-restarting the headset cameras.\n- **PC Studio automatic reconnection & Cymple eye relay hardening**: `Runtime` and `CympleEyeRelay` now automatically reconnect with exponential backoff (0.5–5 s) and cancellable, identity-verified LAN rediscovery (strictly matching session identity without switching to a different headset). Single corrupt JPEG frames no longer terminate the live preview session, `sync_clock` tolerates transient `PING` drops while failing fast on unreachable hosts, and Cymple eye streams coordinate endpoint migration under a shared generation with persistent UDP error recovery.\n- **LAN discovery, update checker, tray behavior & portable packaging**: Added directed subnet broadcast per physical network interface with bounded UDP flood protection so headset discovery works reliably alongside VPN TUN routes; hardened the GitHub Releases update checker with SemVer build-metadata handling, HTTPS-only URL validation, 2 MB response caps, and bounded pagination; updated window close to exit cleanly when idle and minimize to the system tray only while preview or Cymple eye relay is active (with main-thread dynamic tray state); and wrapped portable ZIP releases in a top-level `PicoET-PC-Studio/` folder.\n- **Warm-dark UI & icon refresh across headset panel and PC Studio**: Unified both the on-headset **PicoET-Enhance** companion app and **PicoET PC Studio** on the warm-dark visual language and updated app icon, and cleared PICO Dock's icon cache during Magisk installation so upgrades display the new icon immediately.\n\n### Notes & Caveats\n- `versionCode` is 34. The `PTJIPC5` shared-memory layout, `PTJ1` / `PSL1` / `PSE1` wire protocols, eye/mouth hooks, and companion app settings are unchanged; existing preferences survive upgrades.\n- Both the headset Magisk module and PC Studio are updated in `v2.8.2`; update both sides for full Wi-Fi jitter tolerance and automatic reconnect recovery.\n\n## 简体中文\n\n### 修复\n- **高码率 Wi-Fi 串流下的头显局域网防断连**：解决 Virtual Desktop 300–500 Mbps 高码率串流期间局域网相机频繁误断连的问题。头显端 `ptj_ipc_daemon` 现通过内核发送队列深度（`TIOCOUTQ`）做拥塞门控，在拥塞时丢弃过时帧而非强写阻塞；发送缓冲扩至 256 KB、流发送超时放宽至 5 秒；`LABELS`/`EYES` 结果改由独立发送线程异步写出，并在主循环直接 `poll` 监听断开以便即时回收旧连接（同时遵守单订阅约定、不踢掉健康在线连接）；最后一个客户端断开后保留 5 秒追踪租约宽限期，短时闪断重连无需冷重启相机。\n- **PC Studio 自动重连与 Cymple 双眼转发稳定性**：实时预览与 Cymple 双眼转发现支持 0.5–5 秒指数退避自动重连，以及可取消、按会话身份严格匹配的局域网重新发现（不会静默切到其他头显）。单帧损坏 JPEG 不再中断实时预览；时钟同步兼容偶发丢包并在不可达 IP 上快速失败；Cymple 双眼共享端点代数同步切换，并在持久 UDP 错误后自动重建套接字恢复。\n- **局域网发现、更新检查、系统托盘与绿色包结构**：为局域网发现补充按物理网卡子网定向广播与 UDP 洪泛上限保护，在开启 VPN TUN 路由时也能稳定发现头显；加固 GitHub Releases 更新检查（SemVer 构建元数据解析、仅允许 HTTPS 链接、2 MB 响应上限与有界分页）；关闭主窗口现改为「空闲直接退出，仅在预览或 Cymple 转发运行期间最小化到系统托盘」，并在主线程同步更新托盘菜单状态；绿色便携 ZIP 改为顶层 `PicoET-PC-Studio/` 目录结构，解压不再散落文件。\n- **头显伴侣应用与 PC Studio 暖暗色视觉统一及 Dock 图标缓存清理**：将头显伴侣应用与 PC Studio 界面及图标统一升级为暖暗色设计语言，并在 Magisk 安装阶段自动清理 PICO Dock 图标缓存，升级后即可直接显示新图标。\n\n### 注意事项\n- `versionCode` 为 34。`PTJIPC5` 共享内存布局、`PTJ1` / `PSL1` / `PSE1` 线协议、眼嘴增强 hook 与伴侣应用配置均无变化，升级保留全部已有设置。\n- 本版本同时更新头显 Magisk 模块与 PC Studio，建议两端一并更新以获得完整的高负载 Wi-Fi 抗抖动与自动重连能力。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1105,
+          "downloadCount": 0,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.8.2/LICENSE"
+        },
+        {
+          "name": "magisk-picoet-enhance-v2.8.2.zip",
+          "size": 2824245,
+          "downloadCount": 19,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.8.2/magisk-picoet-enhance-v2.8.2.zip"
+        },
+        {
+          "name": "magisk-picoet-enhance-v2.8.2.zip.sha256",
+          "size": 100,
+          "downloadCount": 4,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.8.2/magisk-picoet-enhance-v2.8.2.zip.sha256"
+        },
+        {
+          "name": "PicoET-PC-Studio-Setup-v2.8.2.exe",
+          "size": 3594426,
+          "downloadCount": 6,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.8.2/PicoET-PC-Studio-Setup-v2.8.2.exe"
+        },
+        {
+          "name": "PicoET-PC-Studio-Setup-v2.8.2.exe.sha256",
+          "size": 101,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.8.2/PicoET-PC-Studio-Setup-v2.8.2.exe.sha256"
+        },
+        {
+          "name": "picoet-pc-studio-v2.8.2.zip",
+          "size": 2127309,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.8.2/picoet-pc-studio-v2.8.2.zip"
+        },
+        {
+          "name": "picoet-pc-studio-v2.8.2.zip.sha256",
+          "size": 95,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.8.2/picoet-pc-studio-v2.8.2.zip.sha256"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 13228,
+          "downloadCount": 0,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.8.2/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoET-Enhance"
+    },
+    {
+      "id": "picoindexbridge-466805610",
+      "projectId": "picoindexbridge",
+      "projectName": "PicoIndexBridge",
+      "channel": "CH07",
+      "repo": "PicoIndexBridge",
+      "tag": "v1.0.3",
+      "name": "PicoIndexBridge v1.0.3",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T19:50:50Z",
+      "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/tag/v1.0.3",
+      "body": "## English\n\n### Features\n\n- **Native Windows BLE base-station auto-discovery & metadata display**:\n  - Automatically discovers nearby Lighthouse 1.0 (`HTC BS…`) and 2.0 (`LHB-…`) base stations via Windows WinRT BLE without requiring `OVRLighthouseManager`, while remaining compatible with `OVRLighthouseManager` settings when present.\n  - Resolves HTC 1.0 8-hex pair IDs and base-station channels (`A`/`B`/`C` for 1.0, `1`–`16` for 2.0) from Steam's `lighthousedb.json` and live `liblh` optical observations, and displays version, 8-hex ID, and channel clearly in both the status panel and Settings window.\n  - Adds one-click **Scan Nearby** (`POST /api/ble/scan/<instance_id>`), CLI `--scan-ble`, and inline 8-hex ID editing for HTC 1.0 stations in Settings. Nearby unrecognized Valve 2.0 stations are listed for explicit opt-in rather than power-managed automatically.\n- **Live configuration hot-reload & device/station management**:\n  - Saving Settings now applies power timers, hand-tracking options, tracker roles, and base-station toggles live via `POST /api/reload` without interrupting tracking; daemon restarts happen only when network, port, or database paths change.\n  - Adds graphical Settings controls for head-tracker selection (with automatic SpaceSync follow), body-tracker allowlists, and per-station BLE power toggles.\n- **Update checker & sanitized diagnostics export**:\n  - Adds GitHub Release update notifications in the status panel and tray menu.\n  - Adds one-click diagnostics ZIP export (`summary.txt`, `pib_config.sanitized.json`, `status.sanitized.json`, `daemon_logs.txt`, `pib_gui.log`, and filtered `vrserver_pib.txt`) that redacts tokens, private IPs, MAC addresses, hardware serials, and user paths.\n\n### Design Rationale\n\n- Running WinRT BLE scanning and bounded paired-device enumeration off the HTTP accept loop keeps `/api/status` polling and daemon shutdown responsive during manual scans. Filtering Steam `lighthousedb.json` candidates by Lighthouse generation prevents 2.0 serial collisions during HTC 1.0 suffix matching and prevents accidental power control of neighboring setups' 2.0 stations.\n- Separating hot-reloadable runtime fields from restart-only network and path settings—paired with per-instance daemon ownership checks and SHA-256 config verification—lets Settings apply changes live without disrupting an active VR session.\n\n### Notes & Caveats\n\n- Headset native payloads are unchanged from `v1.0.2`. Users already running `v1.0.2` on the headset can update the PC side directly with `install-pico-index-bridge.ps1 -PcOnly` (no headset reboot required).\n\n---\n\n## 简体中文\n\n### 新增功能\n\n- **原生 Windows 蓝牙基站自动发现与详细信息展示**：\n  - 无需安装 `OVRLighthouseManager`，即可通过 Windows WinRT 蓝牙自动发现附近的 Lighthouse 1.0（`HTC BS…`）与 2.0（`LHB-…`）基站，同时继续兼容已有 `OVRLighthouseManager` 配置。\n  - 自动从 Steam `lighthousedb.json` 及 `liblh` 实时光学追踪中补齐 1.0 基站的 8 位配对 ID 与通道（1.0 显示 `A`/`B`/`C`，2.0 显示 `1`–`16`），并在状态面板与设置窗口清晰展示基站版本（1.0 / 2.0）、8 位 ID 与通道。\n  - 设置窗口新增「扫描附近基站」（`POST /api/ble/scan/<instance_id>`）、命令行新增 `--scan-ble`，并支持在设置页直接编辑 1.0 基站的 8 位 ID；未在本机 SteamVR 中出现过的附近 2.0 基站仅列出供手动勾选，避免误控邻近环境的基站。\n- **配置热重载与设备/基站图形化管理**：\n  - 设置窗口保存电源倒计时、手追开关、定位器角色及基站管理开关时，通过 `POST /api/reload` 在线热生效而无需中断追踪；仅在修改网络、端口或数据库路径时自动重启守护进程。\n  - 设置窗口新增头戴定位器选择（支持自动跟随 SpaceSync）、身体定位器勾选列表及逐台基站管理开关。\n- **版本更新检查与一键脱敏诊断导出**：\n  - 状态面板与托盘菜单支持检测 GitHub 最新正式版本并一键前往发布页。\n  - 状态面板新增「导出诊断包」，自动打包 `summary.txt`、`pib_config.sanitized.json`、`status.sanitized.json`、`daemon_logs.txt`、`pib_gui.log` 及过滤后的 `vrserver_pib.txt`，并对密钥、内网 IP、MAC 地址、硬件序列号与本机用户路径自动脱敏。\n\n### 设计说明\n\n- 将 WinRT 蓝牙广播扫描与带超时保护的已配对设备枚举放在独立扫描线程中执行，使扫描期间 `/api/status` 轮询与退出指令保持即时响应；按基站世代过滤 Steam `lighthousedb.json` 记录可避免 2.0 序列号与 1.0 尾号发生碰撞，并避免自动控制陌生 2.0 基站。\n- 将可热重载的运行参数与需要重启的网络/路径参数分离，并结合守护进程实例归属校验与配置文件 SHA-256 核对，使设置修改在不打断当前 VR 会话的前提下安全生效。\n\n### 注意事项\n\n- 头显端原生模块与 `v1.0.2` 一致，已在头显安装 `v1.0.2` 的用户可直接运行 `install-pico-index-bridge.ps1 -PcOnly` 仅升级 PC 端（无需重启头显）。",
+      "assets": [
+        {
+          "name": "PicoIndexBridge-v1.0.3.zip",
+          "size": 9641520,
+          "downloadCount": 5,
+          "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/download/v1.0.3/PicoIndexBridge-v1.0.3.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 1742,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoIndexBridge/releases/download/v1.0.3/SHA256SUMS.txt"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoIndexBridge"
+    },
+    {
+      "id": "picofacialbridge-466774274",
+      "projectId": "picofacialbridge",
+      "projectName": "PicoFacialBridge",
+      "channel": "CH02",
+      "repo": "PicoFacialBridge",
+      "tag": "v0.8.0",
+      "name": "PicoFacialBridge v0.8.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T19:24:48Z",
+      "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/tag/v0.8.0",
+      "body": "## What's new\n\n### Features\n- **Multi-LAN UDP transport (Wi-Fi, USB-Ethernet, USB tethering)**: Replaced the Wi-Fi-only socket with a single-selector non-blocking IPv4 transport that discovers and binds Wi-Fi, USB-Ethernet (including direct link-local `169.254.x.x`), and USB tethering interfaces while filtering out VPN and virtual adapters. Each interface binds its own local IPv4 address and Android `Network` handle, recovers automatically from repeated listener errors, reconciles USB interfaces periodically, and releases only the affected consumer when a link drops or changes network identity.\n- **Headset IP display and one-tap copy**: The **PC connection** card now displays the headset's active LAN IPv4 address(es) even before the service starts, with a one-tap copy button (and an address picker when multiple interfaces are active) for pinned-IP PC setup.\n- **Actionable onboarding, permission recovery, and status feedback**: Added a direct **Open app settings** button when Android stops showing permission prompts, immediate error feedback if no active LAN is available on Start, clearer guidance when a PC client connects without sending `PXR_SUB` (such as legacy `PicoFacialDataModule`), and distinct states for standby, local pause, send recovery, and standalone gaze waiting. Foreground notifications now follow the same resolved service phase as the dashboard and refresh immediately on language switches.\n- **Warm-dark UI and icon refresh**: Updated both Bridge and Probe layouts, cards, and adaptive launcher icons to a warm-dark theme.\n\n- **Signed release builds**: Official GitHub Releases now ship a non-debuggable `release` APK (`PicoFacialBridge-v0.8.0-arm64-v8a-release.apk`) signed with a persistent release keystore, allowing future releases to upgrade in place without losing preferences.\n\n### Design Rationale\n- Explicit IPv4 `0.0.0.0` binding avoids `UnsupportedAddressTypeException` on Android 10's IPv6-default NIO wildcard, and per-route `(interface, IPv4, networkHandle)` ownership prevents cross-LAN interference when two networks share overlapping private subnets.\n- Separating control and data send-failure windows lets transient route blips recover on retry before evicting a peer, while keeping a short duplicate-safe rediscovery window lets PC clients reconnect cleanly after an unclean restart without `STOP`.\n\n### Notes & Caveats\n- Wire protocols (`BridgeSplit`, `PXR_SUB`, and standalone native gaze) and the rootless boundary are unchanged; existing `UnifiedPicoModule` and direct-gaze clients remain compatible.\n- Verified with all 12 host Java test suites (including IPv6-default binding, route isolation, and multicast recovery), Python contract and inspector checks, bilingual resource checks, Gradle release/debug build & lint, and on a PICO 4 Pro (Android 10) via `BridgeUiTest` (64 checks) plus live LAN multicast/unicast/restart/gaze/STOP tests.\n- When upgrading from an older `v0.7.x` debug-signed build to this release-signed APK, uninstall the previous version once before installing `v0.8.0`. Subsequent releases share the same persistent signing key and can upgrade in place.\n\n\n## 更新内容\n\n### 新增\n- **多局域网 UDP 传输（Wi-Fi、USB 网卡、USB 共享网络）**：用单 `Selector` 非阻塞 IPv4 传输层替换原有仅支持 Wi-Fi 的套接字，自动发现并绑定 Wi-Fi、USB 有线网卡（含直连 `169.254.x.x`）与 USB 共享网络，同时过滤 VPN 及虚拟网卡。每张网卡独立绑定本地 IPv4 与 Android `Network` 句柄，监听连续异常时自动重建并恢复组播，定期对账 USB 网卡状态，链路断开或切换网络时仅释放受影响客户端。\n- **头显 IP 展示与一键复制**：**PC 连接**卡片现直接展示头显当前局域网 IPv4 地址（未启动服务也能查看），支持一键复制（多网卡时弹窗选择），方便在 PC 端配置固定 IP。\n- **更清晰的引导、权限恢复与状态反馈**：权限被系统永久拒绝时提供**打开应用设置**直达按钮；启动前无可用局域网时立即报错提示；PC 连接后未发送 `PXR_SUB`（例如误用旧版 `PicoFacialDataModule`）时明确提示切换 `UnifiedPicoModule`；区分待机、本地暂停、发送恢复中与独立视线等待样本状态。通知栏文案与主界面状态完全同步，切换中英文即时刷新。\n- **暖暗主题与图标升级**：Bridge 与 Probe 界面、卡片及自适应应用图标统一升级为暖暗视觉风格。\n\n- **正式签名 Release 构建**：官方 GitHub Releases 现改为发布非调试版 `release` APK（`PicoFacialBridge-v0.8.0-arm64-v8a-release.apk`），并使用固定持久化密钥签名，后续版本可直接覆盖升级不丢配置。\n\n### 设计理由\n- 显式绑定 IPv4 `0.0.0.0` 可避免 Android 10 默认 IPv6 通配地址触发的 `UnsupportedAddressTypeException`；按 `(网卡, IPv4, networkHandle)` 校验路由归属可在多张局域网网段重叠时防止串网或误中断。\n- 将控制包与数据包发送失败分开计时，避免短暂网络抖动误踢客户端；保留防重复包干扰的短时重发现窗口，确保 PC 端未发 `STOP` 异常重启后也能顺利切到新订阅继续推流。\n\n### 注意事项\n- 不改动现有 `BridgeSplit`、`PXR_SUB` 及独立视线协议格式与免 Root 边界，与现有 `UnifiedPicoModule` 及独立视线客户端完全兼容。\n- 已通过全部 12 组主机 Java 单测（含 IPv6 默认绑定、路由隔离与组播恢复）、Python 契约与追踪面板校验、双语资源一致性、Gradle release/debug 构建与 lint，以及 PICO 4 Pro（Android 10）真机 `BridgeUiTest`（64 项）与真实局域网组播／单播／重启／独立视线／`STOP` 端到端实测。\n- 从旧版 `v0.7.x` 的 debug 签名构建升级到本正式签名版时，需先卸载旧版一次再安装 `v0.8.0`；之后的新版本将沿用同一持久化签名密钥，支持直接覆盖升级。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1130,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.8.0/LICENSE"
+        },
+        {
+          "name": "PicoFacialBridge-v0.8.0-arm64-v8a-release.apk",
+          "size": 518871,
+          "downloadCount": 53,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.8.0/PicoFacialBridge-v0.8.0-arm64-v8a-release.apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 277,
+          "downloadCount": 5,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.8.0/SHA256SUMS.txt"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 2629,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.8.0/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoFacialBridge"
+    },
+    {
+      "id": "vd-picoenhance-466727263",
+      "projectId": "vd-picoenhance",
+      "projectName": "VD-PicoEnhance",
+      "channel": "CH06",
+      "repo": "VD-PicoEnhance",
+      "tag": "v1.3.1",
+      "name": "VD-PicoEnhance v1.3.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T18:42:53Z",
+      "url": "https://github.com/WolalaQAQ/VD-PicoEnhance/releases/tag/v1.3.1",
+      "body": "## English\n\n### Changes & Fixes\n- Harden the unified Windows installer (`install-vd-picoenhance.ps1`) and PC driver patcher (`pc/driver/install.ps1`):\n  - Auto-discover Virtual Desktop Streamer from SteamVR (`openvrpaths.vrpath`), default install paths, and the Windows uninstall registry; support Magisk, KernelSU (`ksud`), and APatch (`apd`) with active `ksud` kernel-version probing and a Zygisk reminder during module flashing.\n  - Fix Windows PowerShell 5.1 compatibility (pure ASCII script, quote-free remote shell commands, and visible elevated UAC error reporting).\n  - Validate target PICO 4 / 4 Pro device identity, the complete module archive, and hand mesh records before modifying PC or headset state; write `mode.txt` to the pending `modules_update` payload on first install, verify installed SHA-256 checksums, and clean temporary headset uploads before rebooting.\n  - Keep headset uninstallation working even when PC Streamer was updated, removed, or has a missing/damaged backup; cancel a pending first-install module without rebooting while preserving recovery scripts on active installs.\n- Broaden hand-mode coldstart compatibility: keep verified PICO OS 5.13.7 enabled by default while allowing other PICO 4 / 4 Pro Android 10 builds (including global firmware) to opt in via `coldstart.sh enable`; read Android `Build` metadata via JNI before loading the DEX and latch incompatible PMS layouts to `unsupported` instead of retrying continuously.\n- Improve managed and native mod resilience: decouple bitrate/quality slider unlocking from system-gesture checkbox errors, switch `StreamingLimits` persistence to atomic temp-file overwrite via `File.Move(..., true)` without referencing `File.Replace`, preserve newer user slider edits across late reads/UI rebuilds, add `ui_localize = 0` in `hand_gesture.txt` to disable Chinese UI localization, and handle UTF-8 BOM config files.\n- Bundle `assets/mesh/README_zh.md` in the release archive, align `config/hand_gesture.example.txt` and README defaults with runtime behavior, and run Windows PowerShell 5.1 installer and PC package checks in release CI.\n\n### Design Rationale\n- Checking device identity, archive completeness, and mesh validity before elevating or writing keeps non-default PC installs, multiple ADB devices, and interrupted installs from leaving partial state.\n- Separating verified default-on firmware from opt-in PICO 4 / 4 Pro Android 10 builds lets non-5.13.7 users try hand-mode coldstart explicitly without risking startup loops on untested PMS layouts.\n- Using `File.Move(string, string, bool)` via reflection avoids referencing `File.Replace` on VD's trimmed Mono runtime while preserving existing preferences if a save fails.\n\n### Notes & Caveats\n- This update changes the Zygisk injector (`arm64-v8a.so`) and capability helper (`classes.dex`), so reboot the headset once after installing.\n- Existing PC Virtual Desktop Streamer `1.34.25.0` battery patches do not need to be re-applied; saved `streaming_limits.txt`, `system_gestures.txt`, and `hand_mesh_fb.bin` are preserved.\n- Verified on PICO 4 Pro / PICO OS 5.13.7 (SELinux Enforcing) with Virtual Desktop `1.34.25.0` (`10728`) using Windows PowerShell 5.1 over wireless ADB.\n\n## Chinese (Simplified)\n\n### 变更与修复\n- 加固 Windows 统一安装器（`install-vd-picoenhance.ps1`）与 PC 驱动补丁脚本（`pc/driver/install.ps1`）：\n  - 支持从 SteamVR 配置（`openvrpaths.vrpath`）、默认目录和系统卸载注册表自动定位 Virtual Desktop Streamer；支持 Magisk、KernelSU（`ksud`）与 APatch（`apd`），通过内核版本探测过滤非活跃 `ksud`，并在刷入阶段提示检查 Zygisk 状态。\n  - 修复 Windows PowerShell 5.1 兼容性（纯 ASCII 脚本、无引号远端 shell 参数，以及提权 UAC 报错与取消原因透传）。\n  - 修改 PC 或头显前先校验 PICO 4 / 4 Pro 设备身份、完整模块压缩包与手部网格数据；首次安装正确写入 `modules_update` 中的 `mode.txt` 并校验核心文件 SHA-256，重启前自动清理头显临时上传目录。\n  - PC 端 Streamer 已更新、卸载或原件备份缺失/损坏时仍可正常卸载头显模块；未重启的首次安装直接取消待生效更新且不重启，已激活或损坏的活跃安装保留恢复脚本走正常重启卸载。\n- 放宽手势模式启动助手（`coldstart`）的固件门控：已验证的 PICO OS 5.13.7 保持默认开启，其他 PICO 4 / 4 Pro Android 10 固件（含海外版）默认停用并可通过 `coldstart.sh enable` 手动启用；原生引导改为通过 JNI 读取 `Build` 信息，在加载 DEX 前完成筛选，不兼容的 PMS 结构锁存为 `unsupported` 不再持续重试。\n- 增强托管与原生 Mod 稳定性：将码率/画质滑块解锁与“屏蔽系统手势”复选框异常隔离；`StreamingLimits` 改为临时文件 + 反射 `File.Move(..., true)` 原子覆盖（不引用 `File.Replace`），延迟读取或界面重建不覆盖用户新调值；在 `hand_gesture.txt` 新增 `ui_localize = 0` 可关闭中文界面汉化；原生与托管配置解析均兼容 UTF-8 BOM。\n- 发布整合包补齐 `assets/mesh/README_zh.md`，对齐 `config/hand_gesture.example.txt` 与中英文 README 的默认值说明，并在发布 CI 中同时覆盖 PowerShell 7 与 Windows PowerShell 5.1 测试。\n\n### 设计理由\n- 在提权或写入前完成设备、压缩包和网格校验，可避免自定义 PC 目录、多 ADB 设备连接或中途失败留下半成品状态。\n- 将默认开启的已验证固件与可手动开启的其他 PICO 4 / 4 Pro Android 10 固件分开，既方便非 5.13.7 用户主动试用，也能在不兼容的 PMS 布局上及时止损。\n- 通过反射调用 `File.Move(string, string, bool)` 可避开 VD 裁剪版 Mono 缺失的 `File.Replace`，同时在写入失败时保留原有配置。\n\n### 注意事项\n- 本次更新涉及 Zygisk 注入器（`arm64-v8a.so`）与启动能力助手（`classes.dex`），安装后需重启一次头显使其生效。\n- PC 端 Virtual Desktop Streamer `1.34.25.0` 的手柄电量补丁无需重复修补；头显已保存的 `streaming_limits.txt`、`system_gestures.txt` 与 `hand_mesh_fb.bin` 会自动保留。\n- 已在 PICO 4 Pro / PICO OS 5.13.7（SELinux Enforcing）与 Virtual Desktop `1.34.25.0`（`10728`）上通过 Windows PowerShell 5.1 无线 ADB 实机验证。",
+      "assets": [
+        {
+          "name": "VD-PicoEnhance-v1.3.1.zip",
+          "size": 653115,
+          "downloadCount": 7,
+          "url": "https://github.com/WolalaQAQ/VD-PicoEnhance/releases/download/v1.3.1/VD-PicoEnhance-v1.3.1.zip"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/VD-PicoEnhance"
+    },
+    {
+      "id": "picoregionswitch-465909165",
+      "projectId": "picoregionswitch",
+      "projectName": "PicoRegionSwitch",
+      "channel": "CH08",
+      "repo": "PicoRegionSwitch",
+      "tag": "v0.6.1",
+      "name": "PicoRegionSwitch v0.6.1",
+      "prerelease": false,
+      "publishedAt": "2026-12-02T06:40:05Z",
+      "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/tag/v0.6.1",
+      "body": "## English\n\n### Features\n- Redesign the headset panel in a warm-dark theme tailored for PICO 4 Pro 2D panels, with serif headings, monospace technical status fields, enlarged raycast-friendly controls (≥52dp), custom confirmation dialogs, and hover/focus visual feedback.\n- Add an original geometric adaptive icon and 192×192 PNG fallbacks (globe with dual switching arcs) and compile `headset/res` resources automatically in `tools/build.py`.\n- Clear the panel's PackageManager parse cache (`PicoRegionSwitch-*`) and PICO Dock `.APP_ICON` caches during Magisk installation so updated icons and metadata take effect on the next boot.\n- Rewrite user and developer documentation with full English/Chinese parity and add community links.\n### Design Rationale\n- Because Magisk pins mounted system directory timestamps, clearing only the panel's parse cache entry and PICO's version-keyed `.APP_ICON` files ensures icon and UI updates reload cleanly without forcing a full-device package cache rebuild.\n- Extend `tests/test_source_contract.py` to validate PNG chunks directly so image assets remain free of stray metadata while keeping full text checks across source files.\n### Notes & Caveats\n- Panel-side UI, icon, installer cache handling, and documentation update only; the switching engine, audited `services.jar` patch, eight-app profiles, data banks, and zero-permission panel contract remain unchanged from `v0.6.0`.\n- Existing `v0.6.0` users can flash the `v0.6.1` ZIP directly in Magisk and reboot once; banks, active region, and account data are preserved.\n\n## 中文\n\n### Features\n- 头显控制面板升级为面向 PICO 4 Pro 2D 面板的暖暗界面，采用衬线标题、等宽技术状态区、大尺寸射线触控控件（≥52dp）、统一风格确认弹窗及悬停/聚焦反馈。\n- 新增原创几何自适应图标及 192×192 抗锯齿 PNG 兜底（经纬地球与双弧切换箭），并在 `tools/build.py` 中接入 `headset/res` 资源编译。\n- 在 Magisk 安装脚本 `customize.sh` 中增加面板解析缓存（`PicoRegionSwitch-*`）与 PICO Dock `.APP_ICON` 图标缓存的定向清理，升级重启后自动生效新图标与元数据。\n- 重写全部用户与开发文档实现完整中英文对齐，并补充社区交流入口。\n### Design Rationale\n- 由于 Magisk 挂载目录的时间戳固定，安装时仅定向清理面板的包解析缓存及 PICO 按版本号命名的 `.APP_ICON` 缓存文件，既能确保新图标和资源在下次开机刷新，又避免触发全机系统包重扫。\n- 扩展 `tests/test_source_contract.py` 直接校验 PNG 数据块，保证图标资源不含多余文本元数据，同时保留其余源码的全文扫描。\n### Notes & Caveats\n- 本版本仅更新头显面板界面、应用图标、安装脚本缓存清理与文档；切区引擎、已审计的 `services.jar` 补丁、八应用配置、数据银行与零权限面板契约均与 `v0.6.0` 保持一致。\n- 已安装 `v0.6.0` 的用户可在 Magisk 中直接刷入 `v0.6.1` ZIP 并重启一次，现有银行、当前区域与账号数据均会保留。",
+      "assets": [
+        {
+          "name": "build-result.json",
+          "size": 387,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.1/build-result.json"
+        },
+        {
+          "name": "LICENSE",
+          "size": 1066,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.1/LICENSE"
+        },
+        {
+          "name": "module-manifest.json",
+          "size": 5112,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.1/module-manifest.json"
+        },
+        {
+          "name": "PicoRegionSwitch-0.6.1.zip",
+          "size": 1177341463,
+          "downloadCount": 4,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.1/PicoRegionSwitch-0.6.1.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 427,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.1/SHA256SUMS.txt"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 963,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.1/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoRegionSwitch"
+    },
+    {
+      "id": "picohandenhance-465555338",
+      "projectId": "picohandenhance",
+      "projectName": "PicoHandEnhance",
+      "channel": "CH05",
+      "repo": "PicoHandEnhance",
+      "tag": "v1.0.0",
+      "name": "PicoHandEnhance v1.0.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-01T22:43:36Z",
+      "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/tag/v1.0.0",
+      "body": "## English\n\n### Features\n- **Hot-switchable dual-engine hand tracking (`libHandTracking.so`)**: Runs Quest 2 v2.10.0 (`DETV62` + `DPEV30MG` on Qualcomm Hexagon HTA + `MGV30MG` causal TCN on CPU) natively on PICO 4 Pro (`PICO OS 5.13.7`), with instant runtime hot-switching back and forth to stock PICO hand tracking (`libHandTracking_orig.so`) and configurable detection cadence (`det_interval`).\n- **System-wide OpenXR multimodal layer (`libopenxr_forwardloader.so`, 64-bit & 32-bit)**: Exposes `XR_META_simultaneous_hands_and_controllers` on top of PICO's OpenXR runtime with configurable held-hand suppression distance and transparent passthrough when a runtime natively provides the extension.\n- **Rootless companion app (`com.pico.handenhance`) & privileged mailbox daemon (`pico_hand_panel`)**: Zero-permission companion APK communicating over an app-sandbox `QHS1` file mailbox verified by UID, inode, and compile-time pinned signing certificate SHA-256.\n- **Zero-binary open-source distribution & local asset preparation (`scripts/prepare_assets.py`)**: Pure-Python + NumPy extractor (no PyTorch dependency) supporting local extracted directories, local Quest 2 OTA ZIPs, and user-supplied HTTP Range URLs, plus automatic Magisk `customize.sh` backup of stock `libHandTracking.so` on device.\n\n### Design Rationale\n- **Compile-time ABI stub for `libtianti_shm_dynamic.so`**: Keeps the repository and GitHub Releases free of any proprietary PICO libraries while linking against the exact `waterdrop::NamedSharedMemoryHolder` ABI exported on device.\n- **Pure-Python lazy ext4 + OTA reader**: Reads only the handful of compressed `odm` blocks containing the 7 Quest 2 handtracking files rather than unpacking a full multi-gigabyte OTA archive.\n- **Compile-time certificate pinning**: `scripts/build.py` extracts the signing certificate SHA-256 from whichever keystore signs the companion APK and compiles it directly into `pico_hand_panel`, preserving strict authentication for both official releases and self-built forks.\n\n### Notes & Caveats\n- Verified on **PICO 4 Pro** running **PICO OS 5.13.7** (Magisk, SELinux Enforcing) with Quest 2 `hollywood` build `52371960014500150` assets.\n- The base Magisk ZIP published on GitHub Releases intentionally omits proprietary Meta/PICO binaries; run `scripts/prepare_assets.py` to inject your locally obtained Quest 2 runtime assets before flashing.\n\n## 简体中文\n\n### Features\n- **双引擎热切换手部追踪（`libHandTracking.so`）**：在 PICO 4 Pro（`PICO OS 5.13.7`）上原生运行 Quest 2 v2.10.0 手追流水线（高通 Hexagon HTA 跑 `DETV62` + `DPEV30MG`，CPU 跑 `MGV30MG` 因果 TCN），支持运行期在 Quest 与 PICO 原厂手追（`libHandTracking_orig.so`）之间实时热切换，并可调节检测间隔（`det_interval`）。\n- **系统级 OpenXR 多模态扩展层（64/32 位 `libopenxr_forwardloader.so`）**：在 PICO 原生 OpenXR 运行时之上提供标准 `XR_META_simultaneous_hands_and_controllers` 扩展，支持可调握柄抑制距离；若底层运行时已原生支持该扩展则自动透明直通。\n- **免 Root 配套应用（`com.pico.handenhance`）与特权邮箱守护进程（`pico_hand_panel`）**：配套 APK 零权限、零 `su`/子进程执行，通过应用沙盒内的 `QHS1` 文件邮箱通信；守护进程校验 UID、inode 与编译期固化的签名证书 SHA-256。\n- **零专有二进制开源发布与本地资产提取工具（`scripts/prepare_assets.py`）**：纯 Python + NumPy（无需 PyTorch），支持本地解压目录、本地 Quest 2 OTA ZIP 与用户自填 HTTP Range 直链按需提取；刷入 Magisk 模块时由 `customize.sh` 自动从本机备份原厂 `libHandTracking.so`。\n\n### Design Rationale\n- **`libtianti_shm_dynamic.so` 编译期空壳 Stub**：仅声明运行期所需的 5 个 `waterdrop::NamedSharedMemoryHolder` 符号供编译链接，确保公开仓库与 Release 不含任何 PICO 系统库。\n- **纯 Python 惰性 OTA + ext4 读取**：直接按需读取 `odm` 分区中包含手追资产的少量压缩块，无需整包解出数 GB 镜像。\n- **编译期证书指纹绑定**：`scripts/build.py` 自动读取签名所用 keystore 的证书 SHA-256 并编入 `pico_hand_panel`，既保证官方 Release 签名强校验，也让自行编译的分支直接匹配自签密钥。\n\n### Notes & Caveats\n- 已在 **PICO 4 Pro**、**PICO OS 5.13.7**（Magisk，SELinux Enforcing）与 Quest 2 `hollywood` 构建号 `52371960014500150` 资产上验证。\n- GitHub Release 分发的基础 Magisk ZIP 不含任何 Meta 或 PICO 专有二进制，刷入前需先在电脑端运行 `scripts/prepare_assets.py` 将自备 Quest 2 资产注入基础包。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1085,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.0/LICENSE"
+        },
+        {
+          "name": "PicoHandEnhance-base-v1.0.0.zip",
+          "size": 1020755,
+          "downloadCount": 16,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.0/PicoHandEnhance-base-v1.0.0.zip"
+        },
+        {
+          "name": "PicoHandEnhance-v1.0.0.apk",
+          "size": 103366,
+          "downloadCount": 15,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.0/PicoHandEnhance-v1.0.0.apk"
+        },
+        {
+          "name": "prepare_assets.py",
+          "size": 85766,
+          "downloadCount": 12,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.0/prepare_assets.py"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 275,
+          "downloadCount": 4,
+          "url": "https://github.com/WolalaQAQ/PicoHandEnhance/releases/download/v1.0.0/SHA256SUMS.txt"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoHandEnhance"
+    },
+    {
+      "id": "picoet-enhance-464939563",
+      "projectId": "picoet-enhance",
+      "projectName": "PicoET-Enhance",
+      "channel": "CH01",
+      "repo": "PicoET-Enhance",
+      "tag": "v2.9.0-beta.4",
+      "name": "PicoET-Enhance v2.9.0-beta.4",
+      "prerelease": true,
+      "publishedAt": "2026-12-01T14:59:04Z",
+      "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/tag/v2.9.0-beta.4",
+      "body": "## English\n\n### Features\n- **Lightweight default mouth model (Lite v2, 22 MB FP32)**: Replaced the legacy 67 MB default model with a zero-BatchNorm `ConvNeXt-Femto @ 256` FONC-Ortho model (`pico_mouth50_lite_v2.onnx`, 22.04 MB, 384-d embeddings). On an RTX 4070 Ti SUPER, DirectML inference drops from ~4.1 ms to ~1.2 ms (3.5× faster), and pure 4-thread CPU inference runs at ~8.1 ms (>100 fps), making CPU offloading viable with zero gaming-GPU load while maintaining zero false tongue triggers on resting and jaw-open guard sets.\n- **45 fps inference pacing, VRCFT default-on & GPU/CPU offloading**: PC Studio now caps model inference at **45 fps** by default via a continuous slider + free numeric input (`15–90 fps`, or `0` uncapped; applies live) and enables **Send expressions to VRCFaceTracking** by default. On skipped frames, model channels hold the latest real inference value without artificial extrapolation, while headset native channels and recording continue at full 90 Hz. Added a DirectML GPU adapter selector (highlighting integrated GPUs for offloading), CPU thread control (with busy-spinning disabled), reusable input buffers, window-visibility preview JPEG gating, opt-in run logging, and `BELOW_NORMAL` worker thread priority. Diagnostics now display separate receive, inference, and output rates along with the active GPU adapter or CPU thread count.\n- **24-channel curated personal calibration (v2 feature head)**: Extended guided personal calibration from the 6 tongue channels to all **24 curated model targets** across 4 groups (Tongue, Cheeks & corners, Split lips, and Smile/frown/upper lip). Users can calibrate all 24 poses in one ~2-minute pass or run/reset individual 6-pose groups (~35 s) incrementally, skip any non-neutral pose without disturbing default weights, and keep existing v1 tongue profiles compatible.\n\n### Design Rationale\n- **FP32 single-package default for both GPU and CPU**: Shipping the 22 MB FP32 Lite v2 model keeps DirectML latency near FP16 (~1.18 ms vs 0.91 ms) while avoiding x86 CPU software-FP16 overhead (~8.1 ms vs 40.7 ms), so one download serves both GPU and zero-GPU-load CPU users without doubling package variants.\n- **Independent Hugging Face model hosting**: Default model weights are now hosted in a dedicated versioned Hugging Face repository (`Wolala/picoet-mouth-models`, pinned tag `mouth50-lite-v2`) with automatic `hf-mirror.com` fallback and SHA-256 verification, decoupling model versions from GitHub software releases.\n- **Reducing VRChat frame-time contention**: Combining the 3.5× faster model with 45 fps inference pacing, iGPU/CPU offloading options, and hidden-window preview gating cuts GPU submission overhead significantly while preserving responsive 90 Hz output to VRCFaceTracking.\n\n### Notes & Caveats\n- `versionCode` is 36. Headset native hooks and the companion app have no functional changes from `v2.9.0-beta.3`; headsets already on `v2.9.0-beta.3` only need to update PC Studio on Windows.\n- Because the Lite v2 model uses 384-d embeddings (the legacy 67 MB model used 512-d), upgrading requires downloading the new model pack (`pico_mouth50_lite_v2.onnx` + `pico_mouth50_lite_v2.json`, ~22 MB) and re-running personal calibration. PC Studio automatically detects the legacy model and displays an upgrade prompt.\n- The Lite v2 backbone (`ConvNeXt-Femto`) is open-source (Apache-2.0 / MIT), and weights were distilled from DINOv3-based teachers; `LICENSE-DINOV3.md` remains bundled with the release model pack.\n\n## 简体中文\n\n### 新功能\n- **轻量默认整嘴模型（Lite v2，22 MB FP32）**：用零 BatchNorm 的 `ConvNeXt-Femto @ 256` FONC-Ortho 模型（`pico_mouth50_lite_v2.onnx`，22.04 MB，384 维特征）替换原 67 MB 旧版默认模型。在 RTX 4070 Ti SUPER 上，DirectML 单帧推理从约 4.1 ms 降至约 1.2 ms（提速约 3.5 倍），4 线程纯 CPU 推理约 8.1 ms（>100 fps），可直接用 CPU 分流实现游戏独显零额外占用，同时在静息与张嘴守卫集上保持零舌部误触发。\n- **默认 45 fps 推理、VRCFT 默认开启与显卡／CPU 分流**：PC Studio 默认将模型推理频率设为 **45 fps**，通过连续滑条 + 自由数值输入（`15–90 fps` 或填 `0` 不限速）实时热调，并默认开启「把表情发送给 VRCFaceTracking」。跳帧时模型通道直接保持最新一次真实推理值、不做插值外推，同时头显原厂通道合流与采集录制继续按 90 Hz 满帧运行。新增 DirectML 显卡选择（标注核显以便分流）、CPU 推理线程数设置（关闭空转自旋）、输入缓冲复用、窗口隐藏／无预览请求时跳过预览 JPEG 编码、日常免落盘日志，以及推理线程 `BELOW_NORMAL` 优先级；诊断页同步区分显示「接收／推理／输出 Hz」与当前生效的显卡／线程数。\n- **24 通道精选混合个人校准（v2 特征头）**：将引导式个人校准从 6 个舌部通道扩展至「精选混合」中的全部 **24 个模型形态键**，划分为 4 组（舌部、面颊与嘴角、独立唇形、微笑／撇嘴／提唇）。支持约 2 分钟一键全套校准，也可按分组（约 35 秒）增量单独校准或重置单组；除放松基准外任意动作均可跳过并保留默认映射，向下兼容旧版 6 通道舌部档案。\n\n### 设计说明\n- **单包 FP32 兼顾 GPU 与纯 CPU**：发布单一 22 MB FP32 轻量模型包，在 DirectML 上仅比 FP16 多约 0.27 ms（1.18 ms vs 0.91 ms），同时避开 x86 CPU 运行 FP16 时的软件转换开销（8.1 ms vs 40.7 ms），无需用户手动区分显卡版或 CPU 版权重。\n- **独立 Hugging Face 模型仓托管**：默认模型权重迁移至独立版本化的 Hugging Face 仓库（`Wolala/picoet-mouth-models`，锁定 tag `mouth50-lite-v2`），客户端内置 `hf-mirror.com` 自动回退与 SHA-256 校验，使模型版本与软件 GitHub Release 彻底解耦。\n- **缓解 VRChat 帧时间争抢**：通过更轻量主干、默认 45 fps 节流、核显／CPU 分流选项与隐藏窗口免编码预览，显著降低后台推理对主游戏显卡的调度争用，同时保持发往 VRCFaceTracking 的 90 Hz 流畅输出。\n\n### 说明与注意事项\n- `versionCode` 为 36。头显端原生 hook 与配套应用相对 `v2.9.0-beta.3` 无功能变动，已升级至 `v2.9.0-beta.3` 的头显仅需更新 Windows 端 PC Studio。\n- 新版轻量模型采用 384 维特征（旧版 67 MB 模型为 512 维），升级后需下载新的轻量模型包（`pico_mouth50_lite_v2.onnx` + `pico_mouth50_lite_v2.json`，约 22 MB）并重新做一次个人校准；PC Studio 会自动识别旧版模型并弹出升级提示。\n- 新模型主干权重来自 `ConvNeXt-Femto`（Apache-2.0 / MIT），蒸馏训练使用了基于 DINOv3 的教师模型，发行模型包继续随附 `LICENSE-DINOV3.md`。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1105,
+          "downloadCount": 0,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.4/LICENSE"
+        },
+        {
+          "name": "magisk-picoet-enhance-v2.9.0-beta.4.zip",
+          "size": 2744748,
+          "downloadCount": 9,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.4/magisk-picoet-enhance-v2.9.0-beta.4.zip"
+        },
+        {
+          "name": "magisk-picoet-enhance-v2.9.0-beta.4.zip.sha256",
+          "size": 107,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.4/magisk-picoet-enhance-v2.9.0-beta.4.zip.sha256"
+        },
+        {
+          "name": "PicoET-PC-Studio-Setup-v2.9.0-beta.4.exe",
+          "size": 12213277,
+          "downloadCount": 5,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.4/PicoET-PC-Studio-Setup-v2.9.0-beta.4.exe"
+        },
+        {
+          "name": "PicoET-PC-Studio-Setup-v2.9.0-beta.4.exe.sha256",
+          "size": 108,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.4/PicoET-PC-Studio-Setup-v2.9.0-beta.4.exe.sha256"
+        },
+        {
+          "name": "picoet-pc-studio-v2.9.0-beta.4.zip",
+          "size": 13583525,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.4/picoet-pc-studio-v2.9.0-beta.4.zip"
+        },
+        {
+          "name": "picoet-pc-studio-v2.9.0-beta.4.zip.sha256",
+          "size": 102,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.4/picoet-pc-studio-v2.9.0-beta.4.zip.sha256"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 19704,
+          "downloadCount": 0,
+          "url": "https://github.com/WolalaQAQ/PicoET-Enhance/releases/download/v2.9.0-beta.4/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoET-Enhance"
+    },
+    {
+      "id": "vd-picoenhance-464306081",
+      "projectId": "vd-picoenhance",
+      "projectName": "VD-PicoEnhance",
+      "channel": "CH06",
+      "repo": "VD-PicoEnhance",
+      "tag": "v1.3.0",
+      "name": "VD-PicoEnhance v1.3.0",
+      "prerelease": false,
+      "publishedAt": "2026-12-01T05:04:21Z",
+      "url": "https://github.com/WolalaQAQ/VD-PicoEnhance/releases/tag/v1.3.0",
+      "body": "## English\n\n### Changes & Fixes\n- Adapt to Virtual Desktop `1.34.25.0` (`versionCode 10728`): add Chinese localization entries for the updated Streaming tab labels (`Track controllers in PCVR games`, `Track hands in PCVR games`) and the updated confirmation dialog, while retaining entries for `1.34.22.0` and `1.34.25.0` (`10722`).\n- Reset hand-pinch hysteresis state when entering palm-facing or fist modes, on `xrLocateHandJointsEXT` failure, or on `xrDestroyHandTrackerEXT` so tracking recovery in the `0.4–0.8 cm` band does not re-emit a stale press edge; mark the digital `IndexPinching` bit (`!`) in `hj_diag()` logs.\n- Move Valve Index controller (Knuckles) <-> PICO optical hand tracking hot-switching out of this repository into [PicoIndexBridge](https://github.com/WolalaQAQ/PicoIndexBridge); the `knuckles/` components and `-WithKnuckles` installer flag are no longer bundled here.\n- Rewrite user and developer documentation (`README`, `docs/PC-SETUP`, `docs/ARCHITECTURE`) with full English/Chinese parity, and update the SteamVR hand-trigger troubleshooting note for VD `1.34.25.0` (`10728`).\n\n### Design Rationale\n- VD `1.34.25.0` (`10728`) switches PCVR raw hand triggers from finger-curl estimation to `aimState.PinchStrengthIndex` and `IndexPinching`. Clearing per-hand pinch hysteresis across non-normal hand modes and tracking interruptions prevents stale trigger edges without altering the normal `pinch_on_cm` / `pinch_off_cm` feel.\n- Separating `PicoIndexBridge` keeps VD-PicoEnhance focused on Virtual Desktop runtime enhancements and avoids bundling an independent SteamVR driver/daemon inside VD updates.\n\n### Notes & Caveats\n- Virtual Desktop Streamer on PC remains `1.34.25.0`; existing PC controller battery patches do not need to be re-applied.\n- The Zygisk injector (`arm64-v8a.so`) is unchanged from `v1.2.2`; upgrading the module payloads takes effect on the next Virtual Desktop launch without rebooting the headset.\n- Verified on PICO 4 Pro / PICO OS 5.13.7 (SELinux Enforcing) with Virtual Desktop `1.34.25.0` (`10728`).\n\n## Chinese (Simplified)\n\n### 变更与修复\n- 适配 Virtual Desktop `1.34.25.0`（`versionCode 10728`）：为串流页更新后的文案（`Track controllers in PCVR games`、`Track hands in PCVR games`）及取消勾选确认弹窗补充中文汉化，同时保留 `1.34.22.0` 与 `1.34.25.0`（`10722`）旧词条。\n- 进入面向头显或握拳模式、`xrLocateHandJointsEXT` 失败或销毁 hand tracker 时复位捏合迟滞状态，避免恢复跟踪时在 `0.4–0.8 cm` 区间残留旧按下沿；在 `hj_diag()` 诊断日志中为 `pinchS` 增加 `IndexPinching` 数字按压标记（`!`）。\n- 将 Valve Index 指虎与 PICO 光学手追的热切换拆分至独立仓库 [PicoIndexBridge](https://github.com/WolalaQAQ/PicoIndexBridge)，本整合包不再附带 `knuckles/` 组件与 `-WithKnuckles` 参数。\n- 重写中英文用户与开发者文档（`README`、`docs/PC-SETUP`、`docs/ARCHITECTURE`）并保持双语对齐，同步更新 `1.34.25.0`（`10728`）的 SteamVR 裸手扳机说明。\n\n### 设计理由\n- VD `1.34.25.0`（`10728`）将 PCVR 裸手扳机从食指弯折估算改为直接读取 `aimState.PinchStrengthIndex` 与 `IndexPinching`。在非正常模式及追踪中断时清理按手保存的捏合迟滞状态，可在不改变常规 `pinch_on_cm` / `pinch_off_cm` 手感的前提下消除残留按下沿。\n- 将 `PicoIndexBridge` 独立拆分可让 VD-PicoEnhance 专注 Virtual Desktop 运行时增强，避免每次 VD 适配都捆绑独立的 SteamVR 驱动与守护进程。\n\n### 注意事项\n- PC 端 Virtual Desktop Streamer 仍为 `1.34.25.0`，已安装的 PC 手柄电量补丁无需重新修补。\n- 本次未改动 Zygisk 注入器（`arm64-v8a.so`），从 `v1.2.2` 升级载荷文件后在下次启动 Virtual Desktop 时自动生效，无需重启头显。\n- 已在 PICO 4 Pro / PICO OS 5.13.7（SELinux Enforcing）与 Virtual Desktop `1.34.25.0`（`10728`）上验证通过。",
+      "assets": [
+        {
+          "name": "VD-PicoEnhance-v1.3.0.zip",
+          "size": 621100,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/VD-PicoEnhance/releases/download/v1.3.0/VD-PicoEnhance-v1.3.0.zip"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/VD-PicoEnhance"
+    },
+    {
+      "id": "picofacialbridge-462317526",
+      "projectId": "picofacialbridge",
+      "projectName": "PicoFacialBridge",
+      "channel": "CH02",
+      "repo": "PicoFacialBridge",
+      "tag": "v0.7.1",
+      "name": "PicoFacialBridge v0.7.1",
+      "prerelease": false,
+      "publishedAt": "2026-11-29T12:01:47Z",
+      "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/tag/v0.7.1",
+      "body": "## What's new\n\n### Features\n- **Clear status when PC pauses a channel**: When a connected PC client leaves an enabled channel unsubscribed (such as when `PicoET PC Studio` enhanced mouth tracking or an external mouth tracker like Cymple takes over face tracking and `UnifiedPicoModule` subscribes to eye tracking only), the Face card now displays `0.0 Hz` with **Not subscribed by PC (enhanced / external face active)** instead of appearing stalled, and the Eye card shows **Not subscribed by PC** if eye tracking is unsubscribed.\n\n### Design Rationale\n- You can leave both **Transmit eye tracking** and **Transmit face tracking** enabled in Bridge once; PC-side `UnifiedPicoModule` dynamically yields and restores face subscription over `PXR_SUB` whenever an enhanced or external face tracker starts or stops, while the headset dashboard immediately reflects which path is active.\n\n### Notes & Caveats\n- Wire protocol (`BridgeSplit` / `PXR_SUB`) and rootless headset behavior are unchanged; fully compatible with existing `UnifiedPicoModule` (`v0.4.x` / `v0.5.0-beta.1`) and direct-gaze clients.\n\n\n## 更新内容\n\n### 新增\n- **PC 未订阅通道的清晰状态显示**：当头显本地通道开关已打开、PC 客户端已连接，但 PC 主动未订阅某一路通道时（例如启用 `PicoET PC Studio` 增强整嘴追踪，或混搭 Cymple 等外部面捕时 `UnifiedPicoModule` 自动仅订阅眼动），面捕卡片会明确显示 `0.0 Hz` 与**PC 未订阅（增强／外部面捕使用中）**，不再显示「暂无新鲜数据」；眼动未被 PC 订阅时同样会显示**PC 未订阅**。\n\n### 设计理由\n- 头显端只需保持**传输眼追**与**传输面捕**常开，PC 侧 `UnifiedPicoModule` 在增强面捕或外部面捕启停时自动通过 `PXR_SUB` 完成面部让路与恢复，头显界面即可直观看到当前生效链路。\n\n### 注意事项\n- 不改动现有 `BridgeSplit`／`PXR_SUB` 协议与免 Root 边界，与现有 `UnifiedPicoModule`（`v0.4.x`／`v0.5.0-beta.1`）及独立视线客户端完全兼容。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1130,
+          "downloadCount": 0,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.7.1/LICENSE"
+        },
+        {
+          "name": "PicoFacialBridge-v0.7.1-arm64-v8a-debug.apk",
+          "size": 494044,
+          "downloadCount": 39,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.7.1/PicoFacialBridge-v0.7.1-arm64-v8a-debug.apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 275,
+          "downloadCount": 7,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.7.1/SHA256SUMS.txt"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 2629,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.7.1/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoFacialBridge"
+    },
+    {
+      "id": "unifiedpicomodule-462277884",
+      "projectId": "unifiedpicomodule",
+      "projectName": "UnifiedPicoModule",
+      "channel": "CH03",
+      "repo": "UnifiedPicoModule",
+      "tag": "v0.5.0-beta.1",
+      "name": "UnifiedPicoModule v0.5.0-beta.1",
+      "prerelease": true,
+      "publishedAt": "2026-11-29T10:53:42Z",
+      "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/tag/v0.5.0-beta.1",
+      "body": "## What's new\n\nThis is the paired VRCFaceTracking pre-release for **`PicoET-Enhance v2.9.0-beta.1`** whole-mouth and tongue tracking (it does not replace the stable `v0.4.1` release).\n\n### Features\n- **PC-side whole-mouth & tongue reception (`MFR1`)**: Receives 50-channel whole-mouth and tongue tracking outputs (including tongue out, left, right, up, down, roll, and finer lip/cheek blendshapes) from `PicoET PC Studio` over local UDP (`127.0.0.1:45682`, configurable via `Tongue.Enabled` and `Tongue.Port`). Also retains support for `TJR1` / `TJR2` tongue-only packets.\n- **Seamless handover with native Bridge tracking**: When `PicoET PC Studio` actively sends full whole-mouth data, the module automatically pauses `PicoFacialBridge` face demand while keeping 90 Hz eye tracking uninterrupted; as soon as PC Studio stops or times out, native Bridge face tracking resumes automatically.\n- **Partial-channel safety**: If `MFR1` only supplies a subset of channels (for example, tongue-only channels or during a headset stock-label dropout), only the active channels are overwritten and native Bridge jaw/lip tracking stays intact.\n- **VRCFT 5.4.5 & Steam VRCFT 6.0 compatible**: Includes the validated VRCFT 6 pupil write-boundary fix from `v0.4.1` in a single DLL.\n\n### Design Rationale\n- **Live routing stays in PC Studio**: Hybrid vs. Model-Only presets and per-channel source switches are controlled directly in `PicoET PC Studio`, so you can adjust routing live without editing module JSON or restarting VRCFaceTracking. Direct `PicoFacialBridge → UnifiedPicoModule` users need zero config changes.\n\n### Notes & Getting Started\n- **Pairing**: Designed to pair with **`PicoET-Enhance v2.9.0-beta.1`** PC Studio. Enable `Tongue.Enabled: true` in `UnifiedPicoModule.json` (or use PC Studio's default `127.0.0.1:45682` output) when testing whole-mouth and tongue tracking.\n- **Eye-only mixed setups unaffected**: When `DisableFaceTracking` is `true` (such as PICO eyes + Cymple mouth), no tongue socket is opened and no external mouth channels are written.\n- **Old config keys tolerated**: `Tongue.MouthMode` and `Tongue.HybridChannels` are no longer needed and are safely ignored if present in existing JSON files.\n\n\n## 更新内容\n\n这是配合 **`PicoET-Enhance v2.9.0-beta.1`** 整嘴与舌部追踪的 VRCFaceTracking 预发布版本（不会覆盖正式版 `v0.4.1`）。\n\n### 新功能\n- **接收 PC 端整嘴与舌部追踪数据（`MFR1`）**：通过本机 UDP（默认 `127.0.0.1:45682`，可在 `UnifiedPicoModule.json` 中通过 `Tongue.Enabled` 与 `Tongue.Port` 配置）直接接收 `PicoET PC Studio` 发出的 50 通道整嘴与舌部结果，支持伸舌、舌左/右、舌上/下、卷舌及细分唇颊表情；同时兼容 `TJR1` / `TJR2` 仅舌头数据包。\n- **与头显原厂面捕无感切换**：当 PC Studio 活跃输出整嘴数据时，模块会自动暂停 `PicoFacialBridge` 的原生面部订阅，同时保持 **90 Hz 眼动追踪不断流**；停止 PC Studio 输出或超时后，自动恢复头显原厂面部追踪。\n- **部分通道安全保护**：当 `MFR1` 仅包含部分通道（例如只输出舌头或头显原生嘴部暂断流）时，仅覆写有效通道，自动保留头显原厂下颌与嘴唇驱动，不会把其他嘴部动作清零。\n- **兼容 VRCFT 5.4.5 与 Steam VRCFT 6.0**：同一份 DLL 完整包含 `v0.4.1` 的 Steam VRCFT 6 瞳孔兼容修复。\n\n### 设计说明\n- **混搭与逐通道路由交给 PC Studio 实时控制**：无需修改模块 JSON 或重启 VRCFaceTracking，即可在 PC Studio 界面里实时切换「精选混合 / 全量混合 / 仅用模型」与单个通道来源；不使用 PC Studio 整嘴功能的用户原有 `Bridge → UnifiedPicoModule` 直连路径零改动。\n\n### 注意事项与快速上手\n- **配对版本**：需搭配 **`PicoET-Enhance v2.9.0-beta.1`** PC Studio 使用；启用整嘴与舌部接收时，请在 `UnifiedPicoModule.json` 中确认 `DisableFaceTracking` 为 `false` 且 `Tongue.Enabled` 为 `true`（默认端口 `45682`）。\n- **眼动混搭不受影响**：若日常使用「PICO 眼追 + Cymple 面捕」（`DisableFaceTracking: true`），模块不会占用 `45682` 端口，也不会写入任何外部嘴部通道。\n- **旧配置向下兼容**：旧版配置中的 `Tongue.MouthMode` 与 `Tongue.HybridChannels` 已不再需要，保留在 JSON 中时会自动忽略而不报错。",
+      "assets": [
+        {
+          "name": "UnifiedPicoModule-0.5.0-beta.1.zip",
+          "size": 351574,
+          "downloadCount": 29,
+          "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/download/v0.5.0-beta.1/UnifiedPicoModule-0.5.0-beta.1.zip"
+        },
+        {
+          "name": "UnifiedPicoModule-0.5.0-beta.1.zip.sha256",
+          "size": 102,
+          "downloadCount": 5,
+          "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/download/v0.5.0-beta.1/UnifiedPicoModule-0.5.0-beta.1.zip.sha256"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/UnifiedPicoModule"
+    },
+    {
+      "id": "vd-picoenhance-453374889",
+      "projectId": "vd-picoenhance",
+      "projectName": "VD-PicoEnhance",
+      "channel": "CH06",
+      "repo": "VD-PicoEnhance",
+      "tag": "v1.2.2",
+      "name": "VD-PicoEnhance v1.2.2",
+      "prerelease": false,
+      "publishedAt": "2026-11-21T02:08:53Z",
+      "url": "https://github.com/WolalaQAQ/VD-PicoEnhance/releases/tag/v1.2.2",
+      "body": "## English\n\n### Fixes\n- Fix Zygisk injection failing under standalone Zygisk implementations (such as ReZygisk and NeoZygisk) when apps launch from the Android USAP pool: skip `api->exemptFd()` when `args->fds_to_ignore` is null, since USAP specialization does not sanitize open file descriptors.\n- Fix staged payload `dlopen()` failing when standalone Zygisk hides the module library from the linker `soinfo` list: fall back to bionic's `__loader_dlopen` with a default-namespace caller (`liblog.so`) so `libvdhs.so` and `libvdhs_shell.so` load in the default linker namespace.\n\n### Design Rationale\n- Keep plain `exemptFd()` and `dlopen()` unchanged on built-in Magisk Zygisk and non-USAP launches, applying the guards only when `fds_to_ignore` is null or plain `dlopen()` is blocked by the anonymous linker namespace.\n- Loading payloads in the default linker namespace preserves `dladdr()` staged paths and existing xDL symbol resolution without changing payload binaries or SELinux policy.\n\n### Notes & Caveats\n- This update changes the Zygisk injector (`arm64-v8a.so`), so reboot the headset after installing for Zygote to load the updated binary.\n- Verified on PICO 4 Pro / PICO OS 5.13.7 with SELinux Enforcing and ReZygisk v1.0.0: Shell gesture-switch payload injection (`com.picoxr.xrshell`) and VD startup capability helper both load cleanly; Virtual Desktop's payload shares the same staging and loader path.\n\n## Chinese (Simplified)\n\n### 修复\n- 修复在独立 Zygisk 实现（如 ReZygisk、NeoZygisk）下，应用经 Android USAP 进程池启动时因 `args->fds_to_ignore` 为空导致 `exemptFd()` 返回失败、进而跳过注入的问题。\n- 修复独立 Zygisk 将模块库从 linker `soinfo` 列表隐藏后，直接调用 `dlopen()` 落入受限匿名命名空间而无法加载应用私有目录中 `libvdhs.so` / `libvdhs_shell.so` 的问题：常规 `dlopen()` 失败时改经 bionic `__loader_dlopen` 并借用默认命名空间中的 `liblog.so` 作为调用者加载载荷。\n\n### 设计理由\n- 在 Magisk 内置 Zygisk 和常规 fork 启动路径上保持原有 `exemptFd()` 与 `dlopen()` 行为不变，仅在 `fds_to_ignore` 为空或常规 `dlopen()` 被匿名命名空间拦截时启用兼容回退。\n- 将载荷仍加载到默认 linker 命名空间，可完整保留 `dladdr()` 路径定位和现有 xDL 符号解析逻辑，无需改动载荷本体或 SELinux 策略。\n\n### 注意事项\n- 本次更新涉及 Zygisk 注入器（`arm64-v8a.so`），安装后需要重启一次头显让 Zygote 重新加载模块。\n- 已在 PICO 4 Pro / PICO OS 5.13.7、SELinux Enforcing 与 ReZygisk v1.0.0 上验证：Shell 手势开关载荷（`com.picoxr.xrshell`）与 VD 启动能力助手均正常加载，VD 主载荷共用同一套暂存与加载路径。",
+      "assets": [
+        {
+          "name": "VD-PicoEnhance-v1.2.2.zip",
+          "size": 757502,
+          "downloadCount": 17,
+          "url": "https://github.com/WolalaQAQ/VD-PicoEnhance/releases/download/v1.2.2/VD-PicoEnhance-v1.2.2.zip"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/VD-PicoEnhance"
+    },
+    {
+      "id": "picofacialbridge-447485309",
+      "projectId": "picofacialbridge",
+      "projectName": "PicoFacialBridge",
+      "channel": "CH02",
+      "repo": "PicoFacialBridge",
+      "tag": "v0.7.0",
+      "name": "PicoFacialBridge v0.7.0",
+      "prerelease": false,
+      "publishedAt": "2026-11-16T19:19:12Z",
+      "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/tag/v0.7.0",
+      "body": "## What's new\n\n### Features\n- Add Tracking values as the first Diagnostics entry, with Eye expr. / Cheeks / Mouth / Native tabs, defaulting to Eye expr. View all 52+1 expressions, pupil diameter in raw units and mm, native openness, gaze XYZ and status words.\n- Add bilingual paired readings, quantity-appropriate bars, search, valid-nonzero filtering and display freeze. Sent packet details show source snapshots and the last successful avatar/gaze E/A/F/X sends, including masks, quality, epochs and group clocks.\n- Refresh visible readings on display frames using the latest source values, without a fixed 10 Hz limit or interpolation.\n\n### Design Rationale\n- Keep debugging under Diagnostics, with a fixed toolbar and independently scrolling readings.\n- Publish new immutable snapshots as observations arrive and reuse unchanged snapshots, without changing capture, forwarding cadence or subscriptions. Preserve separate left/right/mouth source clocks and distinguish observed values from successful UDP sends.\n\n### Notes & Caveats\n- Readings are Bridge-side values before PC processing, not final avatar output. Invalid, stale, disabled, uncaptured and mode-filtered data are distinct from zero; independent right inner brow requires EPI1.\n- Existing BridgeSplit and independent-gaze clients remain compatible. Samples inspected by this screen stay in memory and are not written to logs.\n\n\n## 更新内容\n\n### 新增\n- 诊断第一项新增“追踪数值”，按眼眉／面颊／嘴部／眼动排列，默认眼眉；可查看全部52+1项表情、瞳孔原值与毫米值、原生睁眼度、视线XYZ和状态字。\n- 提供双语成对读数、对应量纲的强度条、搜索、有效非零筛选和显示冻结；发送包详情列出源快照及Avatar／gaze各路最近成功发送的E／A／F／X字段，包含掩码、质量、epoch和分组时钟。\n- 可见读数随屏幕刷新显示最新源值，不再固定限制为10Hz，不做插值。\n\n### 设计理由\n- 调试信息归入诊断，固定工具栏，读数独立滚动。\n- 新观测到达即发布不可变快照，无变化时复用，不改变采集、转发节奏或订阅；保留左右眼及嘴部各自的源时钟，区分观察到的源值与成功UDP发送。\n\n### 注意事项\n- 读数位于Bridge侧、PC后处理之前，不是Avatar最终输出。无效、过期、关闭、未采集和模式过滤与零值分开显示；独立右内眉需EPI1支持。\n- 现有BridgeSplit与独立gaze客户端保持兼容；查看器中的样本仅驻留内存，不写入日志。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1130,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.7.0/LICENSE"
+        },
+        {
+          "name": "PicoFacialBridge-v0.7.0-arm64-v8a-debug.apk",
+          "size": 493732,
+          "downloadCount": 106,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.7.0/PicoFacialBridge-v0.7.0-arm64-v8a-debug.apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 275,
+          "downloadCount": 5,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.7.0/SHA256SUMS.txt"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 2629,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.7.0/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoFacialBridge"
+    },
+    {
+      "id": "picousb-quiet-440765082",
+      "projectId": "picousb-quiet",
+      "projectName": "PicoUSB-Quiet",
+      "channel": "CH09",
+      "repo": "PicoUSB-Quiet",
+      "tag": "v1.0.1",
+      "name": "PicoUSB-Quiet v1.0.1",
+      "prerelease": false,
+      "publishedAt": "2026-11-10T18:44:31Z",
+      "url": "https://github.com/WolalaQAQ/PicoUSB-Quiet/releases/tag/v1.0.1",
+      "body": "Magisk module (Zygisk). Install the ZIP from the Magisk app, then reboot.\nRequires PICO OS (Android 10), Magisk 27+ with Zygisk enabled.\n\nVerified: Cymple Link on PICO 4 Pro / PICO OS 5.13.7.\n**Not tested** (no hardware): the Paper rule. Reports welcome.\n\nCheck the SHA-256 against `SHA256SUMS.txt`.\n\n\n**Full Changelog**: https://github.com/WolalaQAQ/PicoUSB-Quiet/compare/v1.0.0...v1.0.1",
+      "assets": [
+        {
+          "name": "PicoUSB-Quiet-v1.0.1.zip",
+          "size": 93880,
+          "downloadCount": 9,
+          "url": "https://github.com/WolalaQAQ/PicoUSB-Quiet/releases/download/v1.0.1/PicoUSB-Quiet-v1.0.1.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 91,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoUSB-Quiet/releases/download/v1.0.1/SHA256SUMS.txt"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoUSB-Quiet"
+    },
+    {
+      "id": "picousb-quiet-440729291",
+      "projectId": "picousb-quiet",
+      "projectName": "PicoUSB-Quiet",
+      "channel": "CH09",
+      "repo": "PicoUSB-Quiet",
+      "tag": "v1.0.0",
+      "name": "PicoUSB-Quiet v1.0.0",
+      "prerelease": false,
+      "publishedAt": "2026-11-10T18:11:12Z",
+      "url": "https://github.com/WolalaQAQ/PicoUSB-Quiet/releases/tag/v1.0.0",
+      "body": "Magisk module (Zygisk). Install the ZIP from the Magisk app, then reboot.\nRequires PICO OS (Android 10), Magisk 27+ with Zygisk enabled.\n\nVerified: Cymple Link on PICO 4 Pro / PICO OS 5.13.7.\n**Not tested** (no hardware): the Paper rule. Reports welcome.\n\nCheck the SHA-256 against `SHA256SUMS.txt`.\n\n\n**Full Changelog**: https://github.com/WolalaQAQ/PicoUSB-Quiet/commits/v1.0.0",
+      "assets": [
+        {
+          "name": "PicoUSB-Quiet-v1.0.0.zip",
+          "size": 93589,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoUSB-Quiet/releases/download/v1.0.0/PicoUSB-Quiet-v1.0.0.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 91,
+          "downloadCount": 1,
+          "url": "https://github.com/WolalaQAQ/PicoUSB-Quiet/releases/download/v1.0.0/SHA256SUMS.txt"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoUSB-Quiet"
+    },
+    {
+      "id": "picoregionswitch-439270969",
+      "projectId": "picoregionswitch",
+      "projectName": "PicoRegionSwitch",
+      "channel": "CH08",
+      "repo": "PicoRegionSwitch",
+      "tag": "v0.6.0",
+      "name": "PicoRegionSwitch v0.6.0",
+      "prerelease": false,
+      "publishedAt": "2026-11-09T15:01:31Z",
+      "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/tag/v0.6.0",
+      "body": "## English\n\n### Features\n- Independent MIT-licensed source project for the eight-app offline CN/global switcher.\n- Integrate first-install backup, identical-CN APK staging, interrupted-preparation recovery and first-boot verification into the single Magisk ZIP.\n- Preserve each supported headset's original CN versions as its return profile; retain separate CN/global data banks and version-pinned switch recovery.\n- Add portable builds, host fault tests, locked vendor inputs and tag-triggered CI/Release workflows.\n- Set a PMS-readable SELinux label on retained APKs and wait up to 30 seconds for the observed persistent-process startup transition, retaining the full final health checks.\n### Design Rationale\n- Preserve existing CN code/data compatibility instead of forcing the maintainer's CN app versions onto every headset.\n- Reinstall identical CN APKs before loading the Fitness overlay so the first reboot keeps CN code active; verify the new boot before enabling switches.\n- Keep vendor originals outside Git and keep release signing credentials out of PR jobs and artifacts.\n### Notes & Caveats\n- Stable release for the audited PICO 4 Pro / CN OS 5.13.7 baseline. Root and Magisk are prerequisites; unsupported initial APK identities are rejected.\n- First installation from an uninitialized tool state, pre-boot recovery, first-boot verification, both switching directions, post-resume rollback and overlay removal/startup have hardware acceptance on the supported CN update combination. Other stock APK combinations were not individually installed; a failed boot was not deliberately induced.\n- Official APKs retain their signatures and copyright terms. The module does not upgrade the OS or change base regional properties.\n\n## 中文\n\n### Features\n- 将八应用离线国区／全球区切换器拆为独立 MIT 开源项目。\n- 在同一 Magisk ZIP 内集成首次安装备份、相同国区 APK 暂存、准备中断恢复和首次开机验证。\n- 为每台受支持设备保留原国区版本作为返回档位，沿用独立两区银行与版本绑定的切区恢复。\n- 增加可移植构建、主机故障测试、官方输入锁定及 tag 触发的 CI／Release 流程。\n- 为保留的APK设置PMS可读SELinux标签；对已观察到的持久进程启动过渡最多等待30秒，最终仍执行完整健康检查。\n### Design Rationale\n- 保持原国区代码与数据的兼容，不强制其他用户采用维护者的国区版本。\n- 加载运动中心映射前先原样重装国区 APK，确保首次重启仍运行国区代码；新 boot 核验通过后才开放切区。\n- 官方原件不进入 Git，发布签名凭据不提供给 PR 任务或打入制品。\n### Notes & Caveats\n- 面向已审计 PICO 4 Pro／国区 OS 5.13.7 的正式版，需要 root 和 Magisk；不支持的初始 APK 摘要会被拒绝。\n- 已在受支持的国区更新组合上，从工具未初始化状态完成首次安装、重启前恢复、首次开机验证、两向切换、恢复运行后回滚及撤销映射后启动的真机验收。其他原装APK组合未逐一实装，也未故意制造开机失败。\n- 官方 APK 保留原签名及版权条款；模块不升级 OS，不修改底层地区属性。",
+      "assets": [
+        {
+          "name": "build-result.json",
+          "size": 387,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.0/build-result.json"
+        },
+        {
+          "name": "LICENSE",
+          "size": 1066,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.0/LICENSE"
+        },
+        {
+          "name": "module-manifest.json",
+          "size": 5111,
+          "downloadCount": 2,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.0/module-manifest.json"
+        },
+        {
+          "name": "PicoRegionSwitch-0.6.0.zip",
+          "size": 1177262463,
+          "downloadCount": 10,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.0/PicoRegionSwitch-0.6.0.zip"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 427,
+          "downloadCount": 5,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.0/SHA256SUMS.txt"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 963,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/v0.6.0/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoRegionSwitch"
+    },
+    {
+      "id": "picoregionswitch-439249312",
+      "projectId": "picoregionswitch",
+      "projectName": "PicoRegionSwitch",
+      "channel": "CH08",
+      "repo": "PicoRegionSwitch",
+      "tag": "inputs-20261109",
+      "name": "PicoRegionSwitch build inputs — 2026-11-09",
+      "prerelease": true,
+      "publishedAt": "2026-11-09T14:49:12Z",
+      "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/tag/inputs-20261109",
+      "body": "构建输入，不是安装包。包含25份按仓库 `config/inputs.lock.json` 锁定的官方原件：8份国区固件原装APK、8份已核验国区APK、8份全球APK，以及国区5.13.7原始 `services.jar`。供CI构建完整离线模块，普通用户请下载产品版本的安装ZIP。\n\nPICO官方程序的版权和使用条款归各自权利人，不因本项目的MIT许可证而改变。本附件不包含账号、应用数据、设备日志或签名私钥。\n\nBuild inputs, not an installer. Contains the 25 official files pinned by `config/inputs.lock.json`, for building the complete offline module. Download the product release ZIP for installation. Vendor code retains its original copyright and licensing terms; no accounts, application data, device logs or signing keys are included.",
+      "assets": [
+        {
+          "name": "vendor-inputs-20261109.zip",
+          "size": 1794176722,
+          "downloadCount": 4,
+          "url": "https://github.com/WolalaQAQ/PicoRegionSwitch/releases/download/inputs-20261109/vendor-inputs-20261109.zip"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoRegionSwitch"
+    },
+    {
+      "id": "unifiedpicomodule-434546292",
+      "projectId": "unifiedpicomodule",
+      "projectName": "UnifiedPicoModule",
+      "channel": "CH03",
+      "repo": "UnifiedPicoModule",
+      "tag": "v0.4.1",
+      "name": "UnifiedPicoModule v0.4.1",
+      "prerelease": false,
+      "publishedAt": "2026-11-04T22:54:01Z",
+      "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/tag/v0.4.1",
+      "body": "## What's new\n\n### Features\n- Support Steam VRCFT 6.0.0.0 (`3d363792`) with the same DLL used by VRCFT 5.4.5.\n- Fix missing pupil measurements being encoded as constriction in VRCFT 6; retain measured values and VRCFT 5's configured neutral diameter.\n- Add isolated compatibility checks for both official host versions, including native OSC output and legacy Avatar routing.\n\n### Design Rationale\n- Use VRCFT 6's unavailable-measurement sentinel only at the SDK write boundary, keeping source selection, processing and configuration defaults unchanged.\n- Keep the 5.4.5 compilation target and use the host's existing OSC sender; no replacement host or SDK is included.\n\n### Notes & Caveats\n- Official 5.4.5 and Steam 6 component checks cover loading, channel ownership, input clocks, pupil validity/expiry and actual OSC serialization. Real Cymple/VRCFT 6 mixing and Avatar rendering remain untested.\n\n\n## 更新内容\n\n### 新增\n- 同一 DLL 支持 Steam VRCFT 6.0.0.0（`3d363792`）与 VRCFT 5.4.5。\n- 修复 VRCFT 6 将缺失瞳孔测量编码成缩瞳的问题；实测值和 VRCFT 5 配置的中性直径保持原有行为。\n- 增加两版官方宿主的隔离兼容检查，覆盖原生 OSC 输出与旧 Avatar 路由。\n\n### 设计理由\n- 只在 SDK 写入边界使用 VRCFT 6 的无测量标记，来源选择、后处理和配置默认值不变。\n- 继续基于 5.4.5 编译，复用宿主已有 OSC 发送器，不附带替换宿主或 SDK。\n\n### 注意事项\n- 官方 5.4.5 与 Steam 6 组件检查覆盖模块加载、通道所有权、输入时钟、瞳孔有效性／过期和实际 OSC 序列化。真实 Cymple／VRCFT 6 混搭与 Avatar 渲染尚未测试。",
+      "assets": [
+        {
+          "name": "UnifiedPicoModule-0.4.1.zip",
+          "size": 327571,
+          "downloadCount": 216,
+          "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/download/v0.4.1/UnifiedPicoModule-0.4.1.zip"
+        },
+        {
+          "name": "UnifiedPicoModule-0.4.1.zip.sha256",
+          "size": 95,
+          "downloadCount": 27,
+          "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/download/v0.4.1/UnifiedPicoModule-0.4.1.zip.sha256"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/UnifiedPicoModule"
+    },
+    {
+      "id": "vrcft-enhance-434535105",
+      "projectId": "vrcft-enhance",
+      "projectName": "VRCFT-Enhance",
+      "channel": "CH04",
+      "repo": "VRCFT-Enhance",
+      "tag": "v1.1.0",
+      "name": "VRCFT-Enhance v1.1.0",
+      "prerelease": false,
+      "publishedAt": "2026-11-04T22:39:12Z",
+      "url": "https://github.com/WolalaQAQ/VRCFT-Enhance/releases/tag/v1.1.0",
+      "body": "## What's new\n\n### Features\n- Add a separate patch for Steam VRCFT 6.0.0.0, Build 26384174, commit `3d36379253d26961560d84acecd01d509aea467a`; retain the existing 5.4.5 patch unchanged.\n- Port the 4 ms polling default, process-local timer leases, completed IPC snapshots, synchronized host evaluation, concurrent module send queue and non-overlapping left-outer-brow ownership.\n- Add pinned two-target builds, patch tests, settings precedence/invalid-value checks and version-specific packages with provenance records.\n\n### Design Rationale\n- VRCFT 6 already sends on module replies. Preserve that coordinator and native/legacy Avatar routing; interpret `--osc-output-ms` as its maximum mixed-module coalescing wait instead of adding the old periodic sender.\n- Keep Core and ModuleProcess paired while retaining the matching official SDK and native encoder. Publish each target separately rather than treating the common DLL filenames as cross-version compatibility.\n\n### Notes & Caveats\n- In one roughly 30-second single-PICO PC payload replay, independent IPC eye/mouth sources increased from 78.27 to 88.17/s. Native OSC messages increased from 94.74 to 212.06/s, including repeated snapshots; quantized OSC source matching supports 85.94–88.24 sources/s for the patched run. This is not guaranteed gap-free 90 Hz or a rendering test.\n- The comparison covers the patch bundle, not an isolated polling change. Real Cymple/VRCFT 6 and Avatar rendering remain untested; CPU was not measured in this run.\n- The expression-only left-outer-brow limitation remains. VRCFT 6's output setting has a different meaning from 5.4.5, and packages must match their exact upstream target.\n\n\n## 更新内容\n\n### 新增\n- 为 Steam VRCFT 6.0.0.0、Build 26384174、提交 `3d36379253d26961560d84acecd01d509aea467a` 增加独立补丁，现有 5.4.5 补丁内容保持不变。\n- 移植默认 4 ms 轮询、进程内定时器租约、完整 IPC 快照、宿主同步计算、线程安全模块发送队列和不重叠的左外眉所有权。\n- 增加双目标固定构建、补丁测试、参数优先级／非法值检查及带来源记录的分版本安装包。\n\n### 设计理由\n- VRCFT 6 已由模块回复触发发送，保留该协调器和原生／旧 Avatar 路由；`--osc-output-ms` 改为最长混搭合并等待，不恢复旧版周期发送器。\n- Core 与 ModuleProcess 配套交付，SDK 和原生编码库保留匹配的官方版本；两个目标分包，不因 DLL 同名就视为跨版本兼容。\n\n### 注意事项\n- 一次约30秒单 PICO 的 PC 负载回放中，IPC 独立眼嘴新源由78.27提升至88.17个／秒。原生 OSC 消息由94.74提升至212.06个／秒，包含重复快照；补丁轮按量化 OSC 值归源可验证85.94–88.24个新源／秒。这不是无缺口90Hz保证，也不是渲染测试。\n- 对照覆盖整套补丁，不是只改变轮询常量。真实 Cymple／VRCFT 6 及 Avatar 渲染未测，本轮没有测 CPU。\n- 保留仅表情模块的左外眉限制。VRCFT 6 的 output 参数含义与5.4.5不同，安装包必须匹配各自的确切上游目标。",
+      "assets": [
+        {
+          "name": "VRCFT-Enhance-1.1.0-7add148.zip",
+          "size": 111437,
+          "downloadCount": 20,
+          "url": "https://github.com/WolalaQAQ/VRCFT-Enhance/releases/download/v1.1.0/VRCFT-Enhance-1.1.0-7add148.zip"
+        },
+        {
+          "name": "VRCFT-Enhance-1.1.0-vrcft6-3d36379.zip",
+          "size": 118125,
+          "downloadCount": 33,
+          "url": "https://github.com/WolalaQAQ/VRCFT-Enhance/releases/download/v1.1.0/VRCFT-Enhance-1.1.0-vrcft6-3d36379.zip"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/VRCFT-Enhance"
+    },
+    {
+      "id": "picofacialbridge-425943556",
+      "projectId": "picofacialbridge",
+      "projectName": "PicoFacialBridge",
+      "channel": "CH02",
+      "repo": "PicoFacialBridge",
+      "tag": "v0.6.0",
+      "name": "PicoFacialBridge v0.6.0",
+      "prerelease": false,
+      "publishedAt": "2026-10-27T20:20:49Z",
+      "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/tag/v0.6.0",
+      "body": "## What's new\n\n### Features\n- Add a direct native-gaze subscription alongside the existing BridgeSplit avatar session, with its own endpoint, ID, epoch and renewable lease.\n- Replace the single scrolling status screen with a responsive dark dashboard: Eye & face, Gaze and Diagnostics pages, large controls, separate transmission cards, a shared service/mode header, and a matching application icon.\n- Add a dedicated gaze inspector for subscription state, endpoint, ID, epoch, lease remaining, sample validity/age, successful send rate, packet count and send errors. Add collapsible/copyable diagnostic logs.\n\n### Design Rationale\n- Keep gaze consumers independent of VRCFaceTracking and preserve the existing avatar source selection, processing and UDP9030 session.\n- Share the headset UDP socket while separating control namespaces; gaze unsubscribe cannot issue an avatar STOP.\n- Send only the latest fresh native observation for gaze rendering, while retaining the avatar stream's existing history/cadence behavior. Gaze-only health does not require facial-expression updates.\n- Publish an immutable, read-only gaze snapshot for the interface. Display clocks age the lease and source without renewing them; subscribed, locally disabled, invalid and stale are separate states. Page/language changes do not issue tracking or subscription commands.\n- Scroll the whole dashboard in short windows, keep independently scrolling pages in taller windows, and move language controls below the title when space is narrow.\n\n### Notes & Caveats\n- Requires a matching direct-gaze client; existing BridgeSplit clients continue to work without changes. Published 0.5.0 APKs do not contain this protocol.\n- Host protocol/loopback tests, Android build/lint, headset replay coexistence and Bridge process-restart recovery pass. Real gaze also reached an active NVIDIA 616.92 consumer in normally EAC-protected VRChat through the direct client; rendered-region alignment was not visually confirmed.\n- Update the enhanced-mode label to describe independent eye expressions rather than implying independent native gaze.\n- The dashboard redesign is build/static checked. Device UI tests cover navigation, translations, shared-switch behavior and subscription diagnostics in source, but have not been run on a headset for this redesign. Design previews use illustrative data, not captured telemetry.\n\n\n## 更新内容\n\n### 新增\n- 在原BridgeSplit Avatar会话之外，增加直接原生视线订阅，独立维护接收端、订阅ID、epoch和可续期租约。\n- 将原单页状态列表重做为自适应深色仪表盘：眼面捕、Gaze 视线和诊断三页，使用大尺寸操作、独立传输卡片、全局服务／模式状态与配套应用图标。\n- Gaze 独立页面显示订阅状态、客户端地址、ID、epoch、租约剩余、样本有效性／年龄、成功发送频率、包数和发送错误。诊断日志支持展开与复制。\n\n### 设计理由\n- 让视线消费者不依赖VRCFaceTracking，同时保留原Avatar的来源选择、后处理和UDP9030会话。\n- 共用头显UDP入口，但使用不同控制命令；视线退订不会发送Avatar的STOP。\n- 视线渲染只使用最新的新鲜原生观测，Avatar路径继续沿用原有历史与源频率。仅使用视线时，健康检查不等待表情更新。\n- UI 读取不可变的 gaze 状态快照；显示时按时钟计算租约和源年龄，不延长它们。已订阅、本地关闭、视线无效和样本过期分开显示，切页及切换语言不发送追踪／订阅命令。\n- 短窗口使用整页滚动，高窗口保留页面独立滚动；窄窗口将语言按钮移到标题下方，避免挤压正文和应用名称。\n\n### 注意事项\n- 需要实现直连协议的视线客户端；已有BridgeSplit客户端无需修改。已发布的0.5.0 APK不包含该协议。\n- 主机协议／回环、Android构建／lint、头显回放共存及Bridge进程重启恢复已通过。真人gaze也已由直连客户端送至正常EAC保护的VRChat中的NVIDIA 616.92 consumer；渲染区域对齐尚未获得目视确认。\n- 增强模式标签改为逐眼独立表情，避免暗示存在两路独立原生gaze。\n- 新界面采用构建和静态检查验收；设备 UI 测试源码已覆盖导航、翻译、共用开关和订阅诊断，但本次改版尚未在头显运行。设计预览使用演示数据，不是真实遥测截图。",
+      "assets": [
+        {
+          "name": "LICENSE",
+          "size": 1130,
+          "downloadCount": 6,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.6.0/LICENSE"
+        },
+        {
+          "name": "PicoFacialBridge-v0.6.0-arm64-v8a-debug.apk",
+          "size": 437384,
+          "downloadCount": 127,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.6.0/PicoFacialBridge-v0.6.0-arm64-v8a-debug.apk"
+        },
+        {
+          "name": "SHA256SUMS.txt",
+          "size": 275,
+          "downloadCount": 14,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.6.0/SHA256SUMS.txt"
+        },
+        {
+          "name": "THIRD_PARTY_NOTICES.md",
+          "size": 2629,
+          "downloadCount": 7,
+          "url": "https://github.com/WolalaQAQ/PicoFacialBridge/releases/download/v0.6.0/THIRD_PARTY_NOTICES.md"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/PicoFacialBridge"
+    },
+    {
+      "id": "vrcft-enhance-415920762",
+      "projectId": "vrcft-enhance",
+      "projectName": "VRCFT-Enhance",
+      "channel": "CH04",
+      "repo": "VRCFT-Enhance",
+      "tag": "v1.0.1",
+      "name": "VRCFT-Enhance v1.0.1",
+      "prerelease": false,
+      "publishedAt": "2026-10-17T16:16:57Z",
+      "url": "https://github.com/WolalaQAQ/VRCFT-Enhance/releases/tag/v1.0.1",
+      "body": "## What's new\n\n### Features\n- Publish a zip with `VRCFaceTracking.Core.dll` and `VRCFaceTracking.ModuleProcess.dll`, built by CI from this patch, so the host can be updated without a local .NET SDK. The zip also contains `LICENSE` and `INSTALL.txt`.\n\n### Changed\n- Rename the repository to VRCFT-Enhance. The patch content is unchanged apart from the repository name in the modification notices.\n\n### Design Rationale\n- The DLLs are built on a GitHub runner from the same patch that is kept in the repository, and the workflow refuses to publish if the patch does not apply or the build fails.\n- The patch stays in the repository so the shipped DLLs can be traced back to readable source.\n\n### Notes & Caveats\n- The DLLs only replace the two host files of VRCFaceTracking 5.4.5; other versions are untested.\n\n\n## 更新内容\n\n### 新功能\n- 以 zip 形式发布 `VRCFaceTracking.Core.dll` 和 `VRCFaceTracking.ModuleProcess.dll`，由 CI 从本补丁构建，无需本地安装 .NET SDK 即可更新宿主。压缩包内还包含 `LICENSE` 和 `INSTALL.txt`。\n\n### 变更\n- 仓库更名为 VRCFT-Enhance。除修改声明中的仓库名外，补丁内容没有变化。\n\n### 设计理由\n- DLL 在 GitHub runner 上从仓库内同一份补丁构建；补丁无法应用或构建失败时，工作流不会发布。\n- 补丁保留在仓库中，发布的 DLL 可以追溯到可读的源码。\n\n### 注意事项\n- 这两个 DLL 只替换 VRCFaceTracking 5.4.5 的宿主文件；其他版本没有测试过。",
+      "assets": [
+        {
+          "name": "VRCFT-Enhance-1.0.1-7add148.zip",
+          "size": 110625,
+          "downloadCount": 15,
+          "url": "https://github.com/WolalaQAQ/VRCFT-Enhance/releases/download/v1.0.1/VRCFT-Enhance-1.0.1-7add148.zip"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/VRCFT-Enhance"
+    },
+    {
+      "id": "unifiedpicomodule-415815374",
+      "projectId": "unifiedpicomodule",
+      "projectName": "UnifiedPicoModule",
+      "channel": "CH03",
+      "repo": "UnifiedPicoModule",
+      "tag": "v0.4.0",
+      "name": "UnifiedPicoModule v0.4.0",
+      "prerelease": false,
+      "publishedAt": "2026-10-17T13:21:23Z",
+      "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/tag/v0.4.0",
+      "body": "## What's new\n\n### Features\n- Accept BridgeSplit `X` v2 with separate left-eye, right-eye and mouth source clocks, update bits, reception sequences and freshness.\n- Report per-group reception, processing and coalescing, plus new versus repeated SDK writes and timing distributions.\n- Keep the module process's timer resolution effective when VRCFT runs in the background. In testing this restored the module's consumption rate to about 90 Hz.\n\n### Design Rationale\n- Process only groups with a new source sample. Fast eye updates retain mouth output without rerunning mouth smoothing, tongue holds or channel gain.\n- Save the module process's Windows timer policy and clear only `IGNORE_TIMER_RESOLUTION` while tracking. On stop or failure, restore only that bit's original control/state settings, preserving other current policy bits. This keeps official VRCFT 5.4.5's timer request effective in the background without changing priorities or CPU throttling. It applies to the module's own sandbox process only; the VRCFT host process is not touched.\n- Build against the official VRCFaceTracking release commit `7add148` (the Steam build, assembly 5.4.5.0) instead of a later upstream commit. The module code and its output are identical under both.\n\n### Notes & Caveats\n- `X` v1 and existing formats remain supported; `X` v2 requires PicoFacialBridge 0.5.0 or later and PicoET-Enhance 2.3.0 or later. Configuration defaults, expression-derived gaze/eyelids and measured-pupil handling are unchanged.\n- Validated on a PICO 4 Pro with official VRCFT 5.4.5 in an 84-second worn Virtual Desktop session (Cymple mouth with PICO eyes), plus eye-only and combined PICO tracking. About 89.7 `X` packets per second arrived with a new eye source each. This was a short session, not a long-duration stability test.\n- SDK write counts are not OSC or Avatar refresh rates. The official host passes module output to OSC at roughly 61–78 Hz; the patch described in the PicoET-Enhance README raises that to about 87–88 Hz.\n\n## 更新内容\n\n### 新增\n- 接收 BridgeSplit `X` v2，分别维护左右眼与嘴的源时间、更新位、接收序号和新鲜度。\n- 诊断分别记录各组接收、处理和快照合并，以及 SDK 新写入、重复写入和耗时分布。\n- VRCFT 在后台运行时，让模块进程的定时精度保持有效。测试中，模块的消费速率因此恢复到约 90 Hz。\n\n### 设计理由\n- 仅对有新源样本的组运行处理。眼快帧保持嘴部输出，不重复推进嘴部平滑、舌头保持或通道增益。\n- 保存模块进程原有的 Windows timer 策略，追踪期间仅关闭 `IGNORE_TIMER_RESOLUTION`；停止或失败时只还原该位原有的控制／状态设置，保留其他位的当前值。官方 VRCFT 5.4.5 的定时精度请求可在后台生效，不调整优先级或 CPU 节流。这只作用于模块自己的沙盒进程，不触及 VRCFT 宿主进程。\n- 改为基于官方 VRCFaceTracking 正式版提交 `7add148`（Steam 版，程序集 5.4.5.0）构建，不再使用更新的上游提交。模块代码及其输出在两者下完全一致。\n\n### 注意事项\n- 保留 `X` v1 及其他现有格式；`X` v2 需要 PicoFacialBridge 0.5.0 及以上与 PicoET-Enhance 2.3.0 及以上。配置默认值、表情来源的视线／眼睑和实测瞳孔处理不变。\n- 已在 PICO 4 Pro 上、官方 VRCFT 5.4.5 下完成一次 84 秒的真人佩戴 Virtual Desktop 验证（Cymple 嘴部加 PICO 眼部），并验证了仅 PICO 的眼部与眼面同开。每秒约有 89.7 个 `X` 包到达，每个包都带新的眼部源。这是短时验证，不是长时间稳定性测试。\n- SDK 写入数不等于 OSC 或 Avatar 刷新率。官方宿主把模块输出交给 OSC 时约为 61–78 Hz；PicoET-Enhance README 中介绍的补丁可将其提高到约 87–88 Hz。",
+      "assets": [
+        {
+          "name": "UnifiedPicoModule-0.4.0.zip",
+          "size": 324976,
+          "downloadCount": 121,
+          "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/download/v0.4.0/UnifiedPicoModule-0.4.0.zip"
+        },
+        {
+          "name": "UnifiedPicoModule-0.4.0.zip.sha256",
+          "size": 95,
+          "downloadCount": 23,
+          "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/download/v0.4.0/UnifiedPicoModule-0.4.0.zip.sha256"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/UnifiedPicoModule"
+    },
+    {
+      "id": "unifiedpicomodule-413767207",
+      "projectId": "unifiedpicomodule",
+      "projectName": "UnifiedPicoModule",
+      "channel": "CH03",
+      "repo": "UnifiedPicoModule",
+      "tag": "v0.3.0",
+      "name": "UnifiedPicoModule v0.3.0",
+      "prerelease": false,
+      "publishedAt": "2026-10-15T12:09:55Z",
+      "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/tag/v0.3.0",
+      "body": "## What's new\n\n- Receive the independent-eye `X` extension from PicoFacialBridge 0.4.0 or later, preserving separate inner brows and per-eye validity.\n- Use EyeLook expressions for gaze and `1 - EyeBlink` for eyelids across all senders. Native eye packets now supply measured pupil diameter only.\n- Remove the native gaze/openness policies and adaptive gaze smoothing.\n- Refresh the configuration, protocol and migration guides.\n\nBack up your `UnifiedPicoModule.json` before updating, then install the attached ZIP through VRCFT's module manager and restart VRCFT. Built and validated with official VRCFT 5.4.5. Independent expressions also require [PicoET-Enhance 2.2.0](https://github.com/WolalaQAQ/PicoET-Enhance/releases/tag/v2.2.0).\n\nExisting configurations still load. The removed `EyePolicy`, `OpennessPolicy`, `GazeSmoothing` and `LegacyPerEyeGaze` keys are reported and ignored; they can be deleted from your configuration. Other explicit settings are retained.\n\n## 更新内容\n\n- 接收 PicoFacialBridge 0.4.0 及以上的独立眼部 `X` 扩展，保留分开的内眉和逐眼有效性。\n- 所有发送端统一使用 EyeLook 驱动视线、`1 - EyeBlink` 驱动眼睑；原生眼包只提供实测瞳孔直径。\n- 移除原生视线／睁眼度策略与自适应视线平滑，更新配置、协议和迁移指南。\n\n更新前备份 `UnifiedPicoModule.json`，通过 VRCFT 模块管理器安装附件 ZIP 后重新启动。已在官方 VRCFT 5.4.5 上验证；独立表情另需 PicoET-Enhance 2.2.0。旧配置可继续加载，上述已移除字段会记录为未知键并忽略，可自行删除；其余显式设置保留。",
+      "assets": [
+        {
+          "name": "UnifiedPicoModule-0.3.0.zip",
+          "size": 314018,
+          "downloadCount": 37,
+          "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/download/v0.3.0/UnifiedPicoModule-0.3.0.zip"
+        },
+        {
+          "name": "UnifiedPicoModule-0.3.0.zip.sha256",
+          "size": 95,
+          "downloadCount": 3,
+          "url": "https://github.com/WolalaQAQ/UnifiedPicoModule/releases/download/v0.3.0/UnifiedPicoModule-0.3.0.zip.sha256"
+        }
+      ],
+      "repoUrl": "https://github.com/WolalaQAQ/UnifiedPicoModule"
+    }
+  ]
+}
