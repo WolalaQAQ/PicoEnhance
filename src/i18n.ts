@@ -81,6 +81,27 @@ const dict = {
   },
   loading: { zh: '调谐中', en: 'tuning' },
   loadError: { zh: '加载失败，请刷新。', en: 'Load failed. Refresh.' },
+
+  flashWarnWinTitle: { zh: 'photosensitivity_notice.txt', en: 'photosensitivity_notice.txt' },
+  flashWarnBadge: { zh: '视觉与闪光提示', en: 'PHOTOSENSITIVITY NOTICE' },
+  flashWarnTitle: {
+    zh: '进入前提示：本页面包含较强闪烁与动态特效',
+    en: 'Before You Enter: Flashing & Glitch Effects Ahead',
+  },
+  flashWarnBody1: {
+    zh: 'PicoEnhance 网页版包含高频故障闪烁（Glitch）、高对比度色彩切换、WebGL 动态背景与滚动触发特效。如果你对闪光、强视觉刺激或高频动画比较敏感，请留意可能引起的不适。',
+    en: 'The PicoEnhance web portal includes frequent glitch flashes, high-contrast color shifts, animated WebGL shaders, and scroll-triggered effects. If you are sensitive to flashing lights or rapid motion, please proceed with caution.',
+  },
+  flashWarnBody2: {
+    zh: '如果你不太能接受这类特效和闪光，推荐直接前往 GitHub 文档查看——那里以纯静态图文形式完整收录了全部模块介绍、系统架构、推荐组合与下载入口。',
+    en: 'If you prefer to avoid these effects, please use the GitHub documentation instead — it offers the complete module index, architecture overview, recommended stacks, and release links in a calm, static format.',
+  },
+  flashWarnDocsBtn: { zh: '前往 GitHub 文档（无特效）', en: 'GitHub Docs (Static)' },
+  flashWarnEnterBtn: { zh: '我已知晓，进入网站', en: 'Continue to Site' },
+  flashWarnHint: {
+    zh: '仅在首次访问时提示（状态保存在当前浏览器本地）。开启系统「减弱动态效果」也可减少大部分动画。',
+    en: 'Shown on your first visit only (saved locally in this browser). Enabling system "Reduce Motion" also disables most animations.',
+  },
 };
 
 export type Dict = typeof dict;
@@ -109,8 +130,12 @@ export function useT() {
 export function detectLang(): Lang {
   const q = new URLSearchParams(location.search).get('lang');
   if (q === 'zh' || q === 'en') return q;
-  const saved = localStorage.getItem('pe-lang');
-  if (saved === 'zh' || saved === 'en') return saved;
+  try {
+    const saved = localStorage.getItem('pe-lang');
+    if (saved === 'zh' || saved === 'en') return saved;
+  } catch {
+    // Ignore storage access errors in restricted contexts.
+  }
   const langs = navigator.languages?.length ? navigator.languages : [navigator.language];
   return langs.some((l) => l.toLowerCase().startsWith('zh')) ? 'zh' : 'en';
 }
